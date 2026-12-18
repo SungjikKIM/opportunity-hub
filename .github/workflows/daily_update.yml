@@ -1,0 +1,51 @@
+name: 공고 자동 갱신
+
+on:
+  schedule:
+    - cron: '0 1 * * *'   # 매일 KST 10:00 (UTC 01:00)
+  workflow_dispatch:       # GitHub 웹에서 수동 실행 버튼
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 저장소 체크아웃
+        uses: actions/checkout@v4
+
+      - name: Python 3.11 설정
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 의존성 설치
+        run: pip install requests beautifulsoup4 lxml
+
+      - name: 공고 크롤링
+        run: python crawler/update.py
+
+      - name: 신규 공고 이메일 알림
+        continue-on-error: true   # 이메일 발송 실패(SMTP 등)가 커밋/푸시를 막지 않도록
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          NOTIFY_TO: ${{ secrets.NOTIFY_TO }}
+        run: python crawler/notify.py
+
+      - name: 공개 차단 검사 (내부 정보 재유입 방지)
+        id: guard
+        if: ${{ !cancelled() }}
+        run: python crawler/check_public.py
+
+      - name: 변경사항 커밋 & 푸시
+        # 알림 실패는 무시하지만, 차단 검사를 통과한 결과만 커밋한다
+        if: ${{ !cancelled() && steps.guard.outcome == 'success' }}
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/notices.json index.html
+          git diff --staged --quiet || git commit -m "data: $(date '+%Y-%m-%d') 공고 자동 갱신"
+          git push
