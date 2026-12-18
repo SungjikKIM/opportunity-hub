@@ -1,0 +1,92 @@
+[
+  {
+    "id": "featured_sf2027_integrated",
+    "name": "2027년 스마트공장 구축지원사업 (제조AI특화·자율형공장·정부일반형)",
+    "ministry": "중소벤처기업부",
+    "agency": "스마트제조혁신추진단",
+    "deadline": "2027-01-06",
+    "stage": "본공고",
+    "url": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbanc"
+  },
+  {
+    "id": "featured_sf2027_axleader",
+    "name": "상생형 AX선도모델 (2027)",
+    "ministry": "중소벤처기업부",
+    "agency": "중소기업중앙회 / 한국생산성본부",
+    "deadline": "2027-01-06",
+    "stage": "본공고",
+    "url": "https://view.asiae.co.kr/article/2026120601504817049"
+  },
+  {
+    "id": "featured_keit_internet_disclosure",
+    "name": "KEIT 2027 신규기획과제 인터넷공시 (소재부품·디스플레이·배터리·스마트전자)",
+    "ministry": "산업통상자원부",
+    "agency": "한국산업기술기획평가원",
+    "deadline": "",
+    "stage": "설명회·공청회",
+    "url": "https://srome.keit.re.kr/srome/sromeIndex.do"
+  },
+  {
+    "id": "featured_keit_max_tacit",
+    "name": "2027 제조AX 산업기술R&D (제조암묵지 AI솔루션·풀스택 AI팩토리)",
+    "ministry": "산업통상자원부",
+    "agency": "한국산업기술기획평가원",
+    "deadline": "",
+    "stage": "사전공고",
+    "url": "https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveRndPlnnDtlView.do?prgmId=XPG201010000&sbjtPlnnAncmId=000992"
+  },
+  {
+    "id": "featured_kiat_ai_agent",
+    "name": "산업현장 문제해결형 산업AI 에이전트 기술개발 (생산계획·SCM·재고)",
+    "ministry": "산업통상자원부",
+    "agency": "한국산업기술진흥원",
+    "deadline": "",
+    "stage": "사전공고",
+    "url": "https://hellot.net/mobile/article.html?no=112171"
+  },
+  {
+    "id": "featured_kiat_industry_ai_solution",
+    "name": "산업AI 솔루션 실증·확산 (철강 포함 6대 업종)",
+    "ministry": "산업통상자원부",
+    "agency": "한국산업기술진흥원",
+    "deadline": "",
+    "stage": "사전공고",
+    "url": "https://www.dt.co.kr/article/12061908"
+  },
+  {
+    "id": "featured_rnd_plan_2027",
+    "name": "산업부·중기부 2027 R&D 통합시행계획 (연간 일정표)",
+    "ministry": "산업통상자원부",
+    "agency": "KEIT / KIAT / TIPA",
+    "deadline": "",
+    "stage": "사전공고",
+    "url": "https://zdnet.co.kr/view/?no=20251223082022"
+  },
+  {
+    "id": "featured_mss_multi_agent_poc",
+    "name": "중기부 Multi AI Agent PoC (R&D) · 제조데이터 상품 가공",
+    "ministry": "중소벤처기업부",
+    "agency": "스마트제조혁신추진단",
+    "deadline": "",
+    "stage": "사전공고",
+    "url": "https://www.nextlab.ai/post/manufacturing-ai-support-programs-2027"
+  },
+  {
+    "id": "featured_nipa_ai_supply_pool",
+    "name": "NIPA AI 통합 이용권 공급기업 풀 등록",
+    "ministry": "과학기술정보통신부",
+    "agency": "정보통신산업진흥원",
+    "deadline": "",
+    "stage": "사전공고",
+    "url": "https://pms.ai-voucher.or.kr/supply/pool"
+  },
+  {
+    "id": "featured_kitech_jb_demand",
+    "name": "생기원 2027 AI기반 특수목적기계·부품 DX 제조기술 개발 기술수요조사 (전북)",
+    "ministry": "산업통상자원부",
+    "agency": "한국생산기술연구원",
+    "deadline": "",
+    "stage": "수요조사",
+    "url": "https://www.kitech.re.kr/community/business?id=14434&menuMode=READ"
+  }
+]

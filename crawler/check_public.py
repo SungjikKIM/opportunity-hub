@@ -29,7 +29,18 @@ for it in items:
     if bad:
         problems.append(f"notices.json id={it.get('id')} 에 내부 필드 {bad}")
 
-for rel in ("data/notices.json", "index.html"):
+FEATURED_KEYS = {"id", "name", "ministry", "agency", "deadline", "stage", "url"}
+fp = os.path.join(ROOT, "data", "featured.json")
+if os.path.exists(fp):
+    with open(fp, encoding="utf-8") as f:
+        for it in json.load(f):
+            extra = set(it) - FEATURED_KEYS
+            if extra:
+                problems.append(f"featured.json id={it.get('id')} 에 공개 불가 필드 {sorted(extra)}")
+
+for rel in ("data/notices.json", "data/featured.json", "index.html"):
+    if not os.path.exists(os.path.join(ROOT, rel)):
+        continue
     with open(os.path.join(ROOT, rel), encoding="utf-8") as f:
         text = f.read()
     for w in BLOCKED_WORDS:
