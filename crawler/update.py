@@ -40,7 +40,7 @@ import nipa_crawler
 import tipa_crawler
 from common import (
     is_allowed_ministry, is_company_fit, classify_size, classify_domain,
-    classify_role, classify_stage, compute_status, titles_similar, STAGES,
+    classify_role, classify_grade, classify_stage, compute_status, titles_similar, STAGES,
 )
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -260,6 +260,7 @@ def main():
         it.pop("fit", None)
         it["stage"] = classify_stage(it.get("name"), it.get("src"))
         it["role"] = classify_role(it.get("name"), it.get("sub"))
+        it["grade"], it["gradeWhy"] = classify_grade(it.get("name"), it.get("sub"))
         it["status"] = compute_status(it.get("period"), it.get("deadline"), today, it.get("status", ""))
 
     # 마감(deadline 경과) 공고 제거: IRIS 등 병합형 소스는 재수집 시 사라진 마감
@@ -288,14 +289,22 @@ def main():
     # 오래된 뉴스 제거: IT회사 동향/산업별 뉴스 모두 pubDate 기준 7일(일주일)
     # 보관(사용자 지정). pubDate 가 없는 항목(뉴스레터처럼 개별 게시일을 못
     # 뽑는 소스)은 판단 불가이므로 유지한다.
+    # 국내 IT회사는 공식 보도자료라 월 몇 건뿐이므로 60일 보관
     NEWS_MAX_AGE_DAYS = {"IT회사 동향": 7, "산업별 뉴스": 7}
+    DOMESTIC_IT_MAX_AGE_DAYS = 60
+
+    def _news_max_age(it):
+        if it["axis"] == "IT회사 동향" and it.get("region") == "domestic":
+            return DOMESTIC_IT_MAX_AGE_DAYS
+        return NEWS_MAX_AGE_DAYS[it["axis"]]
+
     today_date = datetime.date.today()
     before_news_cnt = len(result)
     result = [
         it for it in result
         if it.get("axis") not in NEWS_MAX_AGE_DAYS
         or not it.get("pubDate")
-        or it["pubDate"] >= (today_date - datetime.timedelta(days=NEWS_MAX_AGE_DAYS[it["axis"]])).isoformat()
+        or it["pubDate"] >= (today_date - datetime.timedelta(days=_news_max_age(it))).isoformat()
     ]
     stale_news_cnt = before_news_cnt - len(result)
     if stale_news_cnt:

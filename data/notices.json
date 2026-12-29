@@ -36,7 +36,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_e5af8a98",
@@ -79,7 +81,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "keitsrome_dmnd_f6c294af",
@@ -114,7 +118,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "keitsrome_dmnd_ba28cd5b",
@@ -153,7 +159,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_4100d41a",
@@ -188,7 +196,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "keitsrome_dmnd_3170faf3",
@@ -230,7 +240,9 @@
       "대학산학협력단"
     ],
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "keitsrome_dmnd_e65c1ecf",
@@ -272,7 +284,9 @@
       "대학산학협력단"
     ],
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_bb9916c1",
@@ -313,7 +327,9 @@
     "sz": "small",
     "domain": [
       "AX/DX 솔루션 공급"
-    ]
+    ],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "keitsrome_dmnd_481bf4a0",
@@ -358,7 +374,9 @@
     "sz": "small",
     "domain": [
       "AI·피지컬AI R&D"
-    ]
+    ],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "keitsrome_dmnd_cec8e3e5",
@@ -404,7 +422,9 @@
       "대학산학협력단"
     ],
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_35e052a6",
@@ -442,7 +462,9 @@
       "대학산학협력단"
     ],
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "keitsrome_dmnd_ffad6b0a",
@@ -485,7 +507,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_3a73fd30",
@@ -528,7 +552,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_029fe396",
@@ -567,7 +593,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "keitsrome_dmnd_0ce623b2",
@@ -602,7 +630,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_6775d6b6",
@@ -645,7 +675,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_4d8adbed",
@@ -688,7 +720,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_1fccb567",
@@ -723,7 +757,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "keitsrome_dmnd_7248f660",
@@ -764,7 +800,9 @@
     "sz": "small",
     "domain": [
       "AX/DX 솔루션 공급"
-    ]
+    ],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "keitsrome_dmnd_c0a4f7b7",
@@ -803,7 +841,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "keitsrome_dmnd_2a72a24c",
@@ -846,7 +886,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_b005f21f",
@@ -885,7 +927,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_eccb22fe",
@@ -934,7 +978,9 @@
     "sz": "small",
     "domain": [
       "AI·피지컬AI R&D"
-    ]
+    ],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "keitsrome_dmnd_8a01a315",
@@ -973,7 +1019,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_023e6cfe",
@@ -1022,7 +1070,9 @@
     "sz": "small",
     "domain": [
       "AI·피지컬AI R&D"
-    ]
+    ],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "keitsrome_dmnd_c421e250",
@@ -1061,7 +1111,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_ff76c094",
@@ -1096,7 +1148,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "keitsrome_dmnd_af55b88a",
@@ -1145,7 +1199,9 @@
     "sz": "small",
     "domain": [
       "AI·피지컬AI R&D"
-    ]
+    ],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "keitsrome_dmnd_37b51e3c",
@@ -1184,7 +1240,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_7c20b65a",
@@ -1225,7 +1283,9 @@
     "sz": "small",
     "domain": [
       "AX/DX 솔루션 공급"
-    ]
+    ],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "keitsrome_dmnd_4f1871c4",
@@ -1264,7 +1324,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "keitsrome_dmnd_0ff627ff",
@@ -1307,7 +1369,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_0c5fb7d6",
@@ -1350,7 +1414,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_78cc05d1",
@@ -1393,7 +1459,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_2f7984c0",
@@ -1432,7 +1500,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_27f43764",
@@ -1473,7 +1543,9 @@
     "sz": "small",
     "domain": [
       "AX/DX 솔루션 공급"
-    ]
+    ],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "keitsrome_dmnd_a9adb139",
@@ -1518,7 +1590,9 @@
     "sz": "small",
     "domain": [
       "AI·피지컬AI R&D"
-    ]
+    ],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "keitsrome_dmnd_037be498",
@@ -1565,7 +1639,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_8c9f15b3",
@@ -1604,7 +1680,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_0faed4ab",
@@ -1647,7 +1725,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "keitsrome_dmnd_35bf03ec",
@@ -1694,7 +1774,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_591749b2",
@@ -1729,7 +1811,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_a0c1d593",
@@ -1768,7 +1852,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_8d73dbc8",
@@ -1803,7 +1889,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_b423fe6c",
@@ -1838,7 +1926,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_cc5f5c49",
@@ -1873,7 +1963,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "keitsrome_dmnd_9f099959",
@@ -1916,7 +2008,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "keitsrome_dmnd_dfa9a89d",
@@ -1955,7 +2049,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_0210cd7c",
@@ -1990,7 +2086,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "keitsrome_dmnd_da08567a",
@@ -2025,7 +2123,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_3f471024",
@@ -2068,7 +2168,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_df519ebc",
@@ -2107,7 +2209,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_8bba5bdf",
@@ -2146,7 +2250,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_b98f1f04",
@@ -2181,7 +2287,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "keitsrome_dmnd_33bb5e6e",
@@ -2220,7 +2328,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_df4b416d",
@@ -2259,7 +2369,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "keitsrome_dmnd_c56593aa",
@@ -2308,7 +2420,9 @@
     "sz": "small",
     "domain": [
       "AI·피지컬AI R&D"
-    ]
+    ],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "keitsrome_dmnd_a13c4532",
@@ -2343,333 +2457,9 @@
     "stage": "수요조사",
     "role": "주관",
     "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "kistep_017852_2",
-    "axis": "지원사업",
-    "name": "2026년 범부처 통합연구지원시스템 운영지원사업 신규과제 공모",
-    "sub": "통합연구지원시스템 운영지원사업",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "과학기술정보통신부",
-    "agency": "한국과학기술기획평가원",
-    "deadline": "2027-10-31",
-    "src": "KISTEP",
-    "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do",
-    "post": {
-      "ancmId": "017852",
-      "bsnsYy": "2026",
-      "sorgnBsnsCd": "S051449",
-      "bsnsAncmSn": "2",
-      "ancmTurn": "1",
-      "hirkSorgnBsnsCd": "S050499",
-      "sorgnId": "10000"
-    },
-    "tags": [
-      {
-        "text": "#KISTEP",
-        "type": "agency"
-      },
-      {
-        "text": "#과기부",
-        "type": "ministry"
-      }
-    ],
-    "origin": "IRIS",
-    "stage": "본공고",
-    "role": "주관",
-    "status": "접수중",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "nrf_024837_1",
-    "axis": "지원사업",
-    "name": "국산양자컴퓨터 그랜드 제조 챌린지",
-    "sub": "국산양자컴퓨터 그랜드 제조 챌린지",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "과학기술정보통신부",
-    "agency": "한국연구재단",
-    "deadline": "2026-12-28",
-    "src": "NRF",
-    "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do",
-    "post": {
-      "ancmId": "024837",
-      "bsnsYy": "2027",
-      "sorgnBsnsCd": "S051687",
-      "bsnsAncmSn": "1",
-      "ancmTurn": "1",
-      "hirkSorgnBsnsCd": "S051681",
-      "sorgnId": "10001"
-    },
-    "tags": [
-      {
-        "text": "#NRF",
-        "type": "agency"
-      },
-      {
-        "text": "#과기부",
-        "type": "ministry"
-      }
-    ],
-    "origin": "IRIS",
-    "stage": "본공고",
-    "role": "주관",
-    "status": "접수중",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "kiat_5423662998c345c9896ccf0bc3f65017",
-    "axis": "지원사업",
-    "name": "2028년도 산업혁신인재성장지원사업(교육훈련) 신규 지원분야 수요조사 공고",
-    "sub": "사업공고",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "산업통상자원부",
-    "agency": "한국산업기술진흥원",
-    "deadline": "2027-01-08",
-    "period": "2026-11-30 ~ 2027-01-08",
-    "pubDate": "2026-12-01",
-    "src": "KIAT",
-    "url": "https://www.kiat.or.kr/front/board/boardContentsView.do?contents_id=5423662998c345c9896ccf0bc3f65017",
-    "tags": [
-      {
-        "text": "#KIAT",
-        "type": "agency"
-      },
-      {
-        "text": "#산자부",
-        "type": "ministry"
-      }
-    ],
-    "status": "접수중",
-    "origin": "KIAT",
-    "stage": "수요조사",
-    "role": "주관",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "kiat_f511d776231a44d68e18a81b3079b7eb",
-    "axis": "지원사업",
-    "name": "2027년 가상공학플랫폼구축사업(자율실험실) 기업 수요조사",
-    "sub": "사업공고",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "산업통상자원부",
-    "agency": "한국산업기술진흥원",
-    "deadline": "2026-11-04",
-    "period": "2026-10-21 ~ 2026-11-04",
-    "pubDate": "2026-10-21",
-    "src": "KIAT",
-    "url": "https://www.kiat.or.kr/front/board/boardContentsView.do?contents_id=f511d776231a44d68e18a81b3079b7eb",
-    "tags": [
-      {
-        "text": "#KIAT",
-        "type": "agency"
-      },
-      {
-        "text": "#산자부",
-        "type": "ministry"
-      }
-    ],
-    "status": "마감",
-    "origin": "KIAT",
-    "stage": "수요조사",
-    "role": "주관",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "kiat_5b2b8b4063ae4eb787b347b92f99abb0",
-    "axis": "지원사업",
-    "name": "2026년 하반기 브라질 산업기술국제협력 수요조사",
-    "sub": "사업공고",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "산업통상자원부",
-    "agency": "한국산업기술진흥원",
-    "deadline": "2026-10-16",
-    "period": "2026-10-01 ~ 2026-10-16",
-    "pubDate": "2026-10-01",
-    "src": "KIAT",
-    "url": "https://www.kiat.or.kr/front/board/boardContentsView.do?contents_id=5b2b8b4063ae4eb787b347b92f99abb0",
-    "tags": [
-      {
-        "text": "#KIAT",
-        "type": "agency"
-      },
-      {
-        "text": "#산자부",
-        "type": "ministry"
-      }
-    ],
-    "status": "마감",
-    "origin": "KIAT",
-    "stage": "수요조사",
-    "role": "주관",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "kiat_c2b43bc1355c4c47aae3ac8f29f6d543",
-    "axis": "지원사업",
-    "name": "2027년 소부장 미래혁신기반구축사업 기업 수요조사 공고",
-    "sub": "사업공고",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "산업통상자원부",
-    "agency": "한국산업기술진흥원",
-    "deadline": "2026-09-30",
-    "period": "2026-09-14 ~ 2026-09-30",
-    "pubDate": "2026-09-14",
-    "src": "KIAT",
-    "url": "https://www.kiat.or.kr/front/board/boardContentsView.do?contents_id=c2b43bc1355c4c47aae3ac8f29f6d543",
-    "tags": [
-      {
-        "text": "#KIAT",
-        "type": "agency"
-      },
-      {
-        "text": "#산자부",
-        "type": "ministry"
-      }
-    ],
-    "status": "마감",
-    "origin": "KIAT",
-    "stage": "수요조사",
-    "role": "주관",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "kiat_174045adffe845b09857dcc1b7766698",
-    "axis": "지원사업",
-    "name": "「2027년 국가첨단전략산업 소부장 중소·중견기업 투자지원금」투자수요 조사",
-    "sub": "사업공고",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "산업통상자원부",
-    "agency": "한국산업기술진흥원",
-    "deadline": "2026-08-26",
-    "period": "2026-08-14 ~ 2026-08-26",
-    "pubDate": "2026-08-14",
-    "src": "KIAT",
-    "url": "https://www.kiat.or.kr/front/board/boardContentsView.do?contents_id=174045adffe845b09857dcc1b7766698",
-    "tags": [
-      {
-        "text": "#KIAT",
-        "type": "agency"
-      },
-      {
-        "text": "#산자부",
-        "type": "ministry"
-      }
-    ],
-    "status": "마감",
-    "origin": "KIAT",
-    "stage": "수요조사",
-    "role": "주관",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "kiat_40d6691f0b314a36b9e07cad19f50e8a",
-    "axis": "지원사업",
-    "name": "2027년도 가상공학플랫폼구축사업(자율실험실) 신규 프로젝트 수요조사 연장공고",
-    "sub": "사업공고",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "산업통상자원부",
-    "agency": "한국산업기술진흥원",
-    "deadline": "2026-08-11",
-    "period": "2026-07-29 ~ 2026-08-11",
-    "pubDate": "2026-07-29",
-    "src": "KIAT",
-    "url": "https://www.kiat.or.kr/front/board/boardContentsView.do?contents_id=40d6691f0b314a36b9e07cad19f50e8a",
-    "tags": [
-      {
-        "text": "#KIAT",
-        "type": "agency"
-      },
-      {
-        "text": "#산자부",
-        "type": "ministry"
-      }
-    ],
-    "status": "마감",
-    "origin": "KIAT",
-    "stage": "수요조사",
-    "role": "주관",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "kiat_kpass_P3157",
-    "axis": "지원사업",
-    "name": "2027년 첨단산업 특성화대학 재정지원 사업 가신청 수요조사",
-    "sub": "K-PASS 수요조사",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "산업통상자원부",
-    "agency": "한국산업기술진흥원",
-    "deadline": "2026-12-24",
-    "period": "2026-12-17 ~ 2026-12-24",
-    "pubDate": "2026-12-17",
-    "src": "KIAT",
-    "url": "https://www.k-pass.kr/notice/ancView.do?ancId=P3157&gubun=NEW",
-    "tags": [
-      {
-        "text": "#KIAT",
-        "type": "agency"
-      },
-      {
-        "text": "#산자부",
-        "type": "ministry"
-      }
-    ],
-    "status": "마감",
-    "origin": "KIAT",
-    "stage": "수요조사",
-    "role": "주관",
-    "sz": "small",
     "domain": [],
-    "alsoIn": []
-  },
-  {
-    "id": "kiat_kpass_P3154",
-    "axis": "지원사업",
-    "name": "2027년 첨단산업 인재양성 부트캠프(문제해결형) 사업 가신청 수요조사",
-    "sub": "K-PASS 수요조사",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "산업통상자원부",
-    "agency": "한국산업기술진흥원",
-    "deadline": "2026-12-24",
-    "period": "2026-12-17 ~ 2026-12-24",
-    "pubDate": "2026-12-16",
-    "src": "KIAT",
-    "url": "https://www.k-pass.kr/notice/ancView.do?ancId=P3154&gubun=NEW",
-    "tags": [
-      {
-        "text": "#KIAT",
-        "type": "agency"
-      },
-      {
-        "text": "#산자부",
-        "type": "ministry"
-      }
-    ],
-    "status": "마감",
-    "origin": "KIAT",
-    "stage": "수요조사",
-    "role": "주관",
-    "sz": "small",
-    "domain": [],
-    "alsoIn": []
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "kiat_025337_1",
@@ -2710,7 +2500,358 @@
     "period": "2026-12-16 ~ 2027-01-08",
     "pubDate": "2026-12-17",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
+  },
+  {
+    "id": "kiat_024957_1",
+    "axis": "지원사업",
+    "name": "2027년도「CVC투자연계대중견중소기업협력(R&D)」2단계 사업공고",
+    "sub": "CVC투자연계대중견중소기업협력(R&D)",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "산업통상자원부",
+    "agency": "한국산업기술진흥원",
+    "deadline": "2027-01-11",
+    "src": "KIAT",
+    "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do",
+    "post": {
+      "ancmId": "024957",
+      "bsnsYy": "2027",
+      "sorgnBsnsCd": "S050177",
+      "bsnsAncmSn": "1",
+      "ancmTurn": "1",
+      "hirkSorgnBsnsCd": "S050176",
+      "sorgnId": "10006"
+    },
+    "tags": [
+      {
+        "text": "#KIAT",
+        "type": "agency"
+      },
+      {
+        "text": "#산자부",
+        "type": "ministry"
+      }
+    ],
+    "origin": "IRIS",
+    "stage": "본공고",
+    "role": "주관",
+    "status": "접수중",
+    "alsoIn": [],
+    "period": "2026-12-18 ~ 2027-01-11",
+    "pubDate": "2026-12-18",
+    "sz": "small",
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
+  },
+  {
+    "id": "kistep_017852_2",
+    "axis": "지원사업",
+    "name": "2026년 범부처 통합연구지원시스템 운영지원사업 신규과제 공모",
+    "sub": "통합연구지원시스템 운영지원사업",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "과학기술정보통신부",
+    "agency": "한국과학기술기획평가원",
+    "deadline": "2027-10-31",
+    "src": "KISTEP",
+    "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do",
+    "post": {
+      "ancmId": "017852",
+      "bsnsYy": "2026",
+      "sorgnBsnsCd": "S051449",
+      "bsnsAncmSn": "2",
+      "ancmTurn": "1",
+      "hirkSorgnBsnsCd": "S050499",
+      "sorgnId": "10000"
+    },
+    "tags": [
+      {
+        "text": "#KISTEP",
+        "type": "agency"
+      },
+      {
+        "text": "#과기부",
+        "type": "ministry"
+      }
+    ],
+    "origin": "IRIS",
+    "stage": "본공고",
+    "role": "주관",
+    "status": "접수중",
+    "sz": "small",
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
+  },
+  {
+    "id": "kiat_5423662998c345c9896ccf0bc3f65017",
+    "axis": "지원사업",
+    "name": "2028년도 산업혁신인재성장지원사업(교육훈련) 신규 지원분야 수요조사 공고",
+    "sub": "사업공고",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "산업통상자원부",
+    "agency": "한국산업기술진흥원",
+    "deadline": "2027-01-08",
+    "period": "2026-11-30 ~ 2027-01-08",
+    "pubDate": "2026-12-01",
+    "src": "KIAT",
+    "url": "https://www.kiat.or.kr/front/board/boardContentsView.do?contents_id=5423662998c345c9896ccf0bc3f65017",
+    "tags": [
+      {
+        "text": "#KIAT",
+        "type": "agency"
+      },
+      {
+        "text": "#산자부",
+        "type": "ministry"
+      }
+    ],
+    "status": "접수중",
+    "origin": "KIAT",
+    "stage": "수요조사",
+    "role": "주관",
+    "sz": "small",
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "교육·인력양성"
+  },
+  {
+    "id": "kiat_f511d776231a44d68e18a81b3079b7eb",
+    "axis": "지원사업",
+    "name": "2027년 가상공학플랫폼구축사업(자율실험실) 기업 수요조사",
+    "sub": "사업공고",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "산업통상자원부",
+    "agency": "한국산업기술진흥원",
+    "deadline": "2026-11-04",
+    "period": "2026-10-21 ~ 2026-11-04",
+    "pubDate": "2026-10-21",
+    "src": "KIAT",
+    "url": "https://www.kiat.or.kr/front/board/boardContentsView.do?contents_id=f511d776231a44d68e18a81b3079b7eb",
+    "tags": [
+      {
+        "text": "#KIAT",
+        "type": "agency"
+      },
+      {
+        "text": "#산자부",
+        "type": "ministry"
+      }
+    ],
+    "status": "마감",
+    "origin": "KIAT",
+    "stage": "수요조사",
+    "role": "주관",
+    "sz": "small",
+    "domain": [],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
+  },
+  {
+    "id": "kiat_5b2b8b4063ae4eb787b347b92f99abb0",
+    "axis": "지원사업",
+    "name": "2026년 하반기 브라질 산업기술국제협력 수요조사",
+    "sub": "사업공고",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "산업통상자원부",
+    "agency": "한국산업기술진흥원",
+    "deadline": "2026-10-16",
+    "period": "2026-10-01 ~ 2026-10-16",
+    "pubDate": "2026-10-01",
+    "src": "KIAT",
+    "url": "https://www.kiat.or.kr/front/board/boardContentsView.do?contents_id=5b2b8b4063ae4eb787b347b92f99abb0",
+    "tags": [
+      {
+        "text": "#KIAT",
+        "type": "agency"
+      },
+      {
+        "text": "#산자부",
+        "type": "ministry"
+      }
+    ],
+    "status": "마감",
+    "origin": "KIAT",
+    "stage": "수요조사",
+    "role": "주관",
+    "sz": "small",
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
+  },
+  {
+    "id": "kiat_c2b43bc1355c4c47aae3ac8f29f6d543",
+    "axis": "지원사업",
+    "name": "2027년 소부장 미래혁신기반구축사업 기업 수요조사 공고",
+    "sub": "사업공고",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "산업통상자원부",
+    "agency": "한국산업기술진흥원",
+    "deadline": "2026-09-30",
+    "period": "2026-09-14 ~ 2026-09-30",
+    "pubDate": "2026-09-14",
+    "src": "KIAT",
+    "url": "https://www.kiat.or.kr/front/board/boardContentsView.do?contents_id=c2b43bc1355c4c47aae3ac8f29f6d543",
+    "tags": [
+      {
+        "text": "#KIAT",
+        "type": "agency"
+      },
+      {
+        "text": "#산자부",
+        "type": "ministry"
+      }
+    ],
+    "status": "마감",
+    "origin": "KIAT",
+    "stage": "수요조사",
+    "role": "주관",
+    "sz": "small",
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
+  },
+  {
+    "id": "kiat_174045adffe845b09857dcc1b7766698",
+    "axis": "지원사업",
+    "name": "「2027년 국가첨단전략산업 소부장 중소·중견기업 투자지원금」투자수요 조사",
+    "sub": "사업공고",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "산업통상자원부",
+    "agency": "한국산업기술진흥원",
+    "deadline": "2026-08-26",
+    "period": "2026-08-14 ~ 2026-08-26",
+    "pubDate": "2026-08-14",
+    "src": "KIAT",
+    "url": "https://www.kiat.or.kr/front/board/boardContentsView.do?contents_id=174045adffe845b09857dcc1b7766698",
+    "tags": [
+      {
+        "text": "#KIAT",
+        "type": "agency"
+      },
+      {
+        "text": "#산자부",
+        "type": "ministry"
+      }
+    ],
+    "status": "마감",
+    "origin": "KIAT",
+    "stage": "수요조사",
+    "role": "주관",
+    "sz": "small",
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
+  },
+  {
+    "id": "kiat_40d6691f0b314a36b9e07cad19f50e8a",
+    "axis": "지원사업",
+    "name": "2027년도 가상공학플랫폼구축사업(자율실험실) 신규 프로젝트 수요조사 연장공고",
+    "sub": "사업공고",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "산업통상자원부",
+    "agency": "한국산업기술진흥원",
+    "deadline": "2026-08-11",
+    "period": "2026-07-29 ~ 2026-08-11",
+    "pubDate": "2026-07-29",
+    "src": "KIAT",
+    "url": "https://www.kiat.or.kr/front/board/boardContentsView.do?contents_id=40d6691f0b314a36b9e07cad19f50e8a",
+    "tags": [
+      {
+        "text": "#KIAT",
+        "type": "agency"
+      },
+      {
+        "text": "#산자부",
+        "type": "ministry"
+      }
+    ],
+    "status": "마감",
+    "origin": "KIAT",
+    "stage": "수요조사",
+    "role": "주관",
+    "sz": "small",
+    "domain": [],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
+  },
+  {
+    "id": "kiat_kpass_P3157",
+    "axis": "지원사업",
+    "name": "2027년 첨단산업 특성화대학 재정지원 사업 가신청 수요조사",
+    "sub": "K-PASS 수요조사",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "산업통상자원부",
+    "agency": "한국산업기술진흥원",
+    "deadline": "2026-12-24",
+    "period": "2026-12-17 ~ 2026-12-24",
+    "pubDate": "2026-12-17",
+    "src": "KIAT",
+    "url": "https://www.k-pass.kr/notice/ancView.do?ancId=P3157&gubun=NEW",
+    "tags": [
+      {
+        "text": "#KIAT",
+        "type": "agency"
+      },
+      {
+        "text": "#산자부",
+        "type": "ministry"
+      }
+    ],
+    "status": "마감",
+    "origin": "KIAT",
+    "stage": "수요조사",
+    "role": "주관",
+    "sz": "small",
+    "domain": [],
+    "alsoIn": [],
+    "grade": "하",
+    "gradeWhy": "교육·인력양성"
+  },
+  {
+    "id": "kiat_kpass_P3154",
+    "axis": "지원사업",
+    "name": "2027년 첨단산업 인재양성 부트캠프(문제해결형) 사업 가신청 수요조사",
+    "sub": "K-PASS 수요조사",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "산업통상자원부",
+    "agency": "한국산업기술진흥원",
+    "deadline": "2026-12-24",
+    "period": "2026-12-17 ~ 2026-12-24",
+    "pubDate": "2026-12-16",
+    "src": "KIAT",
+    "url": "https://www.k-pass.kr/notice/ancView.do?ancId=P3154&gubun=NEW",
+    "tags": [
+      {
+        "text": "#KIAT",
+        "type": "agency"
+      },
+      {
+        "text": "#산자부",
+        "type": "ministry"
+      }
+    ],
+    "status": "마감",
+    "origin": "KIAT",
+    "stage": "수요조사",
+    "role": "주관",
+    "sz": "small",
+    "domain": [],
+    "alsoIn": [],
+    "grade": "하",
+    "gradeWhy": "교육·인력양성"
   },
   {
     "id": "kiat_kpass_P3162",
@@ -2742,7 +2883,9 @@
     "role": "주관",
     "sz": "small",
     "domain": [],
-    "alsoIn": []
+    "alsoIn": [],
+    "grade": "하",
+    "gradeWhy": "교육·인력양성"
   },
   {
     "id": "kiat_kpass_P3161",
@@ -2774,7 +2917,9 @@
     "role": "주관",
     "sz": "small",
     "domain": [],
-    "alsoIn": []
+    "alsoIn": [],
+    "grade": "하",
+    "gradeWhy": "교육·인력양성"
   },
   {
     "id": "nipa_025157_2",
@@ -2824,48 +2969,9 @@
     "domain": [
       "AX/DX 솔루션 공급",
       "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "kiat_024957_1",
-    "axis": "지원사업",
-    "name": "2027년도「CVC투자연계대중견중소기업협력(R&D)」2단계 사업공고",
-    "sub": "CVC투자연계대중견중소기업협력(R&D)",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "산업통상자원부",
-    "agency": "한국산업기술진흥원",
-    "deadline": "2027-01-11",
-    "src": "KIAT",
-    "url": "https://www.iris.go.kr/contents/retrieveBsnsAncmView.do",
-    "post": {
-      "ancmId": "024957",
-      "bsnsYy": "2027",
-      "sorgnBsnsCd": "S050177",
-      "bsnsAncmSn": "1",
-      "ancmTurn": "1",
-      "hirkSorgnBsnsCd": "S050176",
-      "sorgnId": "10006"
-    },
-    "tags": [
-      {
-        "text": "#KIAT",
-        "type": "agency"
-      },
-      {
-        "text": "#산자부",
-        "type": "ministry"
-      }
     ],
-    "origin": "IRIS",
-    "stage": "본공고",
-    "role": "주관",
-    "status": "접수중",
-    "alsoIn": [],
-    "period": "2026-12-18 ~ 2027-01-11",
-    "pubDate": "2026-12-18",
-    "sz": "small",
-    "domain": []
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "nrf_025557_1",
@@ -2903,7 +3009,9 @@
     "role": "주관",
     "status": "접수중",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "기초연구"
   },
   {
     "id": "nrf_025537_1",
@@ -2941,7 +3049,9 @@
     "role": "주관",
     "status": "접수중",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "기초연구"
   },
   {
     "id": "nrf_025558_1",
@@ -2980,7 +3090,9 @@
     "status": "접수중",
     "alsoIn": [],
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "기초연구"
   },
   {
     "id": "nrf_025538_1",
@@ -3018,7 +3130,9 @@
     "role": "주관",
     "status": "접수중",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "기초연구"
   },
   {
     "id": "kiat_572437ce04bf48cab4f8a15f154b8b77",
@@ -3049,7 +3163,9 @@
     "stage": "수요조사",
     "role": "참여기관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "kiat_kpass_P3176",
@@ -3081,7 +3197,9 @@
     "role": "주관",
     "sz": "small",
     "domain": [],
-    "alsoIn": []
+    "alsoIn": [],
+    "grade": "하",
+    "gradeWhy": "교육·인력양성"
   },
   {
     "id": "nrf_025757_1",
@@ -3119,7 +3237,9 @@
     "role": "주관",
     "status": "접수중",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "nrf_025683_1",
@@ -3161,7 +3281,9 @@
     "role": "주관",
     "status": "접수중",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "nrf_025797_1",
@@ -3199,7 +3321,9 @@
     "role": "주관",
     "status": "접수중",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "sf_2027_N_0009_1",
@@ -3228,9 +3352,11 @@
     ],
     "origin": "스마트공장닷컴",
     "stage": "본공고",
-    "role": "주관",
+    "role": "공급기업",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "sf_2027_N_0008_1",
@@ -3263,11 +3389,13 @@
     ],
     "origin": "스마트공장닷컴",
     "stage": "본공고",
-    "role": "주관",
+    "role": "공급기업",
     "sz": "small",
     "domain": [
       "스마트공장·제조현장 구축"
-    ]
+    ],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "sf_2026_N_0230_1",
@@ -3304,7 +3432,9 @@
     "sz": "small",
     "domain": [
       "스마트공장·제조현장 구축"
-    ]
+    ],
+    "grade": "중",
+    "gradeWhy": "제조 AX(소규모)"
   },
   {
     "id": "sf_2026_N_0229_2",
@@ -3354,7 +3484,9 @@
     "domain": [
       "AX/DX 솔루션 공급",
       "스마트공장·제조현장 구축"
-    ]
+    ],
+    "grade": "중",
+    "gradeWhy": "제조 AX(소규모)"
   },
   {
     "id": "sf_2026_N_0229_1",
@@ -3404,7 +3536,9 @@
     "domain": [
       "AX/DX 솔루션 공급",
       "스마트공장·제조현장 구축"
-    ]
+    ],
+    "grade": "중",
+    "gradeWhy": "제조 AX(소규모)"
   },
   {
     "id": "sf_2027_U_0001_0",
@@ -3441,7 +3575,9 @@
     "sz": "small",
     "domain": [
       "스마트공장·제조현장 구축"
-    ]
+    ],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "sf_2027_U_0001_0_dv1001",
@@ -3478,7 +3614,9 @@
     "sz": "small",
     "domain": [
       "스마트공장·제조현장 구축"
-    ]
+    ],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "sf_2027_U_0001_0_dv1002",
@@ -3516,7 +3654,9 @@
     "domain": [
       "스마트공장·제조현장 구축",
       "AI·피지컬AI R&D"
-    ]
+    ],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "sf_2027_U_0001_0_dv1003",
@@ -3553,7 +3693,9 @@
     "sz": "small",
     "domain": [
       "스마트공장·제조현장 구축"
-    ]
+    ],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "sf_2027_U_0001_0_dv1004",
@@ -3599,7 +3741,9 @@
     "domain": [
       "AX/DX 솔루션 공급",
       "스마트공장·제조현장 구축"
-    ]
+    ],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "sf_2026_N_0218_1",
@@ -3641,7 +3785,9 @@
     "domain": [
       "AX/DX 솔루션 공급",
       "스마트공장·제조현장 구축"
-    ]
+    ],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "kiat_c18aaf534ca04f63b28481c57a989bfc",
@@ -3676,7 +3822,9 @@
     "stage": "본공고",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "kiat_d6989e88813e48dcbee7b13222275e7d",
@@ -3707,7 +3855,9 @@
     "stage": "본공고",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "kiat_60b7c3105ce04be2a8f6ffa010c3ee9c",
@@ -3738,7 +3888,9 @@
     "stage": "본공고",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "kiat_03c7d3677fdb469a8580ae97e5d2c7b5",
@@ -3769,7 +3921,9 @@
     "stage": "본공고",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "교육·인력양성"
   },
   {
     "id": "kiat_35ab096e514640aa9ed963c452baf0cf",
@@ -3800,7 +3954,9 @@
     "stage": "본공고",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "행정 안내"
   },
   {
     "id": "kiat_b41d196e02eb4155a9931b4c008b9313",
@@ -3835,7 +3991,9 @@
     "stage": "본공고",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "행정 안내"
   },
   {
     "id": "kiat_45c6174b379846e390b3c112691caf25",
@@ -3866,7 +4024,9 @@
     "stage": "본공고",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "행정 안내"
   },
   {
     "id": "kiat_3969413cfab540c4b0426ad6d7254e0d",
@@ -3897,7 +4057,9 @@
     "stage": "본공고",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "교육·인력양성"
   },
   {
     "id": "kiat_de85fc9eb0074ab1996e80bf36b66de8",
@@ -3928,7 +4090,9 @@
     "stage": "본공고",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "교육·인력양성"
   },
   {
     "id": "kiat_d7056d94135f46d6b10ce798d34e256f",
@@ -3959,7 +4123,9 @@
     "stage": "본공고",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "교육·인력양성"
   },
   {
     "id": "kiat_34c3493b0fcd4d6c8a796b022951795e",
@@ -3990,7 +4156,9 @@
     "stage": "본공고",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "교육·인력양성"
   },
   {
     "id": "kiat_bb3b60e71514452a9351124a309f62af",
@@ -4025,7 +4193,9 @@
     "stage": "본공고",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "kiat_3254f8db3eb5477a923f7e1306fe71db",
@@ -4056,7 +4226,9 @@
     "stage": "본공고",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "kiat_kpass_P3135",
@@ -4087,7 +4259,9 @@
     "stage": "본공고",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "교육·인력양성"
   },
   {
     "id": "nipa_17056",
@@ -4124,7 +4298,9 @@
     "sz": "small",
     "domain": [
       "AI·피지컬AI R&D"
-    ]
+    ],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "nipa_17037",
@@ -4155,7 +4331,9 @@
     "role": "주관",
     "status": "예정",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "nipa_17036",
@@ -4186,7 +4364,9 @@
     "role": "주관",
     "status": "접수중",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "tipa_S02889_S8041_1",
@@ -4218,7 +4398,9 @@
     "role": "주관",
     "alsoIn": [],
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "tipa_S02895_S8047_1",
@@ -4250,7 +4432,9 @@
     "role": "주관",
     "alsoIn": [],
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "tipa_S02847_S6041_12",
@@ -4281,7 +4465,9 @@
     "stage": "본공고",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "교육·인력양성"
   },
   {
     "id": "tipa_S02886_S9J03_1",
@@ -4316,7 +4502,9 @@
     "stage": "본공고",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "tipa_S02888_S9J04_1",
@@ -4355,7 +4543,9 @@
     "stage": "본공고",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "tipa_S02887_S9J02_1",
@@ -4390,7 +4580,9 @@
     "stage": "본공고",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "tipa_S02885_S9J01_1",
@@ -4425,7 +4617,9 @@
     "stage": "본공고",
     "role": "주관",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "kitech_14298",
@@ -4457,10 +4651,12 @@
     ],
     "origin": "KITECH",
     "stage": "수요조사",
-    "role": "주관",
+    "role": "공급기업",
     "status": "마감",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "kitech_14434",
@@ -4497,7 +4693,9 @@
     "sz": "small",
     "domain": [
       "AI·피지컬AI R&D"
-    ]
+    ],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "kitech_14419",
@@ -4536,7 +4734,9 @@
     "role": "주관",
     "status": "미정",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "kitech_14402",
@@ -4575,7 +4775,9 @@
     "role": "주관",
     "status": "미정",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "kitech_14381",
@@ -4614,7 +4816,9 @@
     "role": "참여기관",
     "status": "미정",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "kitech_14380",
@@ -4645,7 +4849,9 @@
     "role": "주관",
     "status": "미정",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "kitech_14379",
@@ -4684,7 +4890,9 @@
     "role": "참여기관",
     "status": "미정",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "kitech_14378",
@@ -4719,7 +4927,9 @@
     "role": "주관",
     "status": "미정",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "kitech_14373",
@@ -4762,7 +4972,9 @@
     "role": "주관",
     "status": "미정",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "kitech_14363",
@@ -4801,7 +5013,9 @@
     "role": "참여기관",
     "status": "미정",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "kitech_14357",
@@ -4844,7 +5058,9 @@
     "role": "주관",
     "status": "미정",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "kitech_14323",
@@ -4885,7 +5101,9 @@
     "sz": "small",
     "domain": [
       "AX/DX 솔루션 공급"
-    ]
+    ],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "kitech_14316",
@@ -4924,7 +5142,9 @@
     "role": "참여기관",
     "status": "미정",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "kitech_14304",
@@ -4959,7 +5179,9 @@
     "role": "주관",
     "status": "미정",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "kitech_14301",
@@ -4994,7 +5216,9 @@
     "role": "주관",
     "status": "미정",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "kitech_14299",
@@ -5029,7 +5253,9 @@
     "role": "주관",
     "status": "미정",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "kitech_14296",
@@ -5064,7 +5290,9 @@
     "role": "주관",
     "status": "미정",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "kitech_14272",
@@ -5110,7 +5338,9 @@
     "domain": [
       "AX/DX 솔루션 공급",
       "AI·피지컬AI R&D"
-    ]
+    ],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "kitech_14270",
@@ -5145,7 +5375,9 @@
     "role": "주관",
     "status": "미정",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "전시·판로"
   },
   {
     "id": "kitech_14265",
@@ -5180,7 +5412,9 @@
     "role": "주관",
     "status": "미정",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "kitech_14228",
@@ -5211,7 +5445,9 @@
     "role": "주관",
     "status": "미정",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "kitech_14227",
@@ -5246,7 +5482,9 @@
     "role": "참여기관",
     "status": "미정",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "nipa_16726",
@@ -5283,7 +5521,9 @@
     "sz": "small",
     "domain": [
       "AI·피지컬AI R&D"
-    ]
+    ],
+    "grade": "하",
+    "gradeWhy": "교육·인력양성"
   },
   {
     "id": "nipa_16691",
@@ -5320,7 +5560,9 @@
     "sz": "small",
     "domain": [
       "AI·피지컬AI R&D"
-    ]
+    ],
+    "grade": "하",
+    "gradeWhy": "교육·인력양성"
   },
   {
     "id": "iris_025798_2",
@@ -5359,7 +5601,9 @@
     "status": "접수중",
     "alsoIn": [],
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "창업"
   },
   {
     "id": "motir_71450",
@@ -5384,65 +5628,9 @@
     "role": "주관",
     "status": "마감",
     "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "motir_71506",
-    "axis": "지원사업",
-    "name": "2027년 K-수출스타 500 참여기업 모집공고",
-    "sub": "무역진흥과",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "산업통상자원부",
-    "agency": "",
-    "deadline": "2026-12-28",
-    "src": "산자부",
-    "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71506/view",
-    "tags": [
-      {
-        "text": "#산자부",
-        "type": "ministry"
-      },
-      {
-        "text": "#참여기관",
-        "type": "role"
-      }
-    ],
-    "origin": "산자부",
-    "stage": "본공고",
-    "role": "주관",
-    "status": "접수중",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "motir_71494",
-    "axis": "지원사업",
-    "name": "2027년 수출지원기반활용사업 참여기업 모집공고(글로벌 수출스타)",
-    "sub": "중견기업지원과",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "산업통상자원부",
-    "agency": "",
-    "deadline": "2026-12-28",
-    "src": "산자부",
-    "url": "https://www.motir.go.kr/kor/article/ATCL2826a2625/71494/view",
-    "tags": [
-      {
-        "text": "#산자부",
-        "type": "ministry"
-      },
-      {
-        "text": "#참여기관",
-        "type": "role"
-      }
-    ],
-    "origin": "산자부",
-    "stage": "본공고",
-    "role": "주관",
-    "status": "접수중",
-    "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "교육·인력양성"
   },
   {
     "id": "bizinfo_pbln_000000000128562",
@@ -5467,7 +5655,9 @@
     "role": "주관",
     "status": "접수중",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "bizinfo_pbln_000000000128559",
@@ -5498,7 +5688,9 @@
     "sz": "small",
     "domain": [
       "AI·피지컬AI R&D"
-    ]
+    ],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "bizinfo_pbln_000000000128558",
@@ -5527,7 +5719,9 @@
     "role": "주관",
     "status": "접수중",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "bizinfo_pbln_000000000128557",
@@ -5552,7 +5746,9 @@
     "role": "주관",
     "status": "접수중",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "창업"
   },
   {
     "id": "bizinfo_pbln_000000000128553",
@@ -5585,7 +5781,9 @@
     "role": "주관",
     "status": "접수중",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "bizinfo_pbln_000000000128552",
@@ -5618,7 +5816,9 @@
     "role": "주관",
     "status": "접수중",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "univ_uos_8964",
@@ -5645,7 +5845,9 @@
     "role": "주관",
     "status": "마감",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "univ_uos_8957",
@@ -5682,7 +5884,9 @@
     "sz": "small",
     "domain": [
       "AI·피지컬AI R&D"
-    ]
+    ],
+    "grade": "상",
+    "gradeWhy": "제조 AX"
   },
   {
     "id": "univ_uos_8949",
@@ -5709,7 +5913,9 @@
     "role": "주관",
     "status": "마감",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "univ_uos_8933",
@@ -5740,7 +5946,9 @@
     "role": "주관",
     "status": "마감",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "univ_uos_8915",
@@ -5767,7 +5975,9 @@
     "role": "주관",
     "status": "마감",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "univ_uos_9087",
@@ -5798,7 +6008,9 @@
     "role": "주관",
     "status": "접수중",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "univ_uos_8950",
@@ -5833,7 +6045,9 @@
     "role": "주관",
     "status": "미정",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "중",
+    "gradeWhy": "제조산업"
   },
   {
     "id": "univ_uos_8973",
@@ -5864,7 +6078,9 @@
     "role": "주관",
     "status": "미정",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "univ_uos_8956",
@@ -5891,7 +6107,9 @@
     "role": "주관",
     "status": "미정",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "기초연구"
   },
   {
     "id": "univ_uos_8990",
@@ -5918,7 +6136,9 @@
     "role": "주관",
     "status": "미정",
     "sz": "small",
-    "domain": []
+    "domain": [],
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음"
   },
   {
     "id": "newsletter_keit_167536",
@@ -6270,66 +6490,6 @@
     "domain": []
   },
   {
-    "id": "itcog_전자신문_bffe46f9d3",
-    "axis": "IT회사 동향",
-    "name": "“브레이크 밟았더니 부러졌다”…화웨이 '2억대' 고급 전기차 결함에 대규모 리콜",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "전자신문",
-    "deadline": "",
-    "pubDate": "2026-12-21",
-    "src": "전자신문",
-    "region": "global",
-    "company": "화웨이",
-    "url": "https://www.etnews.com/20261221000193",
-    "tags": [
-      {
-        "text": "#전자신문",
-        "type": "agency"
-      },
-      {
-        "text": "#모빌리티·자동차",
-        "type": "domain"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "itcog_AI타임스_a7d62a9739",
-    "axis": "IT회사 동향",
-    "name": "오픈AI, 돈 빌리기도 어려워졌다...금융권, 만기 5년서 3년으로 단축 요구",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-21",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "오픈AI",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218691",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
     "id": "itcod_현대오토에버_b3f1244a66",
     "axis": "IT회사 동향",
     "name": "현대오토에버, 공정거래 자율준수프로그램 등급평가 AAA등급",
@@ -6642,37 +6802,6 @@
     "region": "global",
     "company": "오픈AI",
     "url": "https://www.aitimes.com/news/articleView.html?idxno=218727",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "itcog_AI타임스_7de8a65133",
-    "axis": "IT회사 동향",
-    "name": "오픈AI, 결혼식 열고 '딸'까지 만든 AI 에이전트 가동 중단",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-21",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "오픈AI",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218684",
     "tags": [
       {
         "text": "#AI타임스",
@@ -9581,90 +9710,6 @@
     "domain": []
   },
   {
-    "id": "hk_2026122136511",
-    "name": "\"자동차 없이도 차량 SW 개발…'책상 위 시험장' 만든다\"",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-12-21",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026122136511",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      },
-      {
-        "text": "#모빌리티·자동차",
-        "type": "domain"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "모빌리티·자동차",
-    "origin": "한경산업",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_2026122136841",
-    "name": "현대차, 국내 최초 수소전기 광역버스 출시",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-12-21",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026122136841",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      },
-      {
-        "text": "#소재·에너지",
-        "type": "domain"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "소재·에너지",
-    "origin": "한경산업",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_202612211966",
-    "name": "기아, 'CES 2027'서 PBV·로보틱스 등 미래 모빌리티 비전 제시",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-12-21",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/202612211966g",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      },
-      {
-        "text": "#모빌리티·자동차",
-        "type": "domain"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "모빌리티·자동차",
-    "origin": "한경산업",
-    "sz": "small",
-    "domain": []
-  },
-  {
     "id": "hk_2026122414241",
     "name": "LIG D&A, 방사청서 총 3200억 계약 수주",
     "sub": "",
@@ -9888,34 +9933,6 @@
     "domain": []
   },
   {
-    "id": "hk_2026122136221",
-    "name": "車 줄고 신재생 증가…바뀐 군산 산업지도",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-12-21",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026122136221",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      },
-      {
-        "text": "#소재·에너지",
-        "type": "domain"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "소재·에너지",
-    "origin": "한경산업",
-    "sz": "small",
-    "domain": []
-  },
-  {
     "id": "hk_202612286310",
     "name": "이도테라원, 군산·울산·평택서 5㎿ 규모 태양광 사업 추진",
     "sub": "",
@@ -10111,138 +10128,6 @@
     ],
     "axis": "산업별 뉴스",
     "category": "철강",
-    "origin": "한경산업",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_2026122136521",
-    "name": "LG화학, 보육원에 성탄 선물 전달",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-12-21",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026122136521",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "석유화학",
-    "origin": "한경산업",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_2026122136191",
-    "name": "中에 밀리고 CB에 치이고…2차전지社 '생존 기로'",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-12-21",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026122136191",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "석유화학",
-    "origin": "한경산업",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_2026122137011",
-    "name": "성탄절 카드 대신 날아든 청구서 폭탄…'K배터리' 줄도산 공포",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-12-21",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026122137011",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      },
-      {
-        "text": "#모빌리티·자동차",
-        "type": "domain"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "모빌리티·자동차",
-    "origin": "한경산업",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_2026122136171",
-    "name": "석화·철강에 메스 댄 정부, 2차전지엔 미온적",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-12-21",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026122136171",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      },
-      {
-        "text": "#철강",
-        "type": "domain"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "철강",
-    "origin": "한경산업",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_2026122136181",
-    "name": "K배터리株 열풍, 3년만에 악몽으로",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-12-21",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026122136181",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      },
-      {
-        "text": "#모빌리티·자동차",
-        "type": "domain"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "모빌리티·자동차",
     "origin": "한경산업",
     "sz": "small",
     "domain": []
