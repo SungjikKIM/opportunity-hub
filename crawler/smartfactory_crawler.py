@@ -15,12 +15,13 @@ run() 전체가 죽어 스마트공장닷컴 수집분이 통째로 0건이 됐�
     {"key":"biz"} → bizList[].bizDept2List[].bizDept3List[].dv1 ("DV1001|DV1002" 등)
 rcptStts: "1" 접수중, "2" 접수예정, "3" 접수마감 (목록 화면 JS 기준).
 """
+import html
 import re
 
 try:
-    from common import post, auto_tags
+    from common import post, auto_tags, is_preselected
 except ImportError:
-    from crawler.common import post, auto_tags
+    from crawler.common import post, auto_tags, is_preselected
 
 BASE = "https://www.smart-factory.kr"
 API_URL = BASE + "/usr/bg/ba/ma/bsnsPbanc/selectBsnsPbancPage.do"
@@ -35,6 +36,8 @@ BASE_TAGS = [
 CODE_URL = BASE + "/cm/codeList.do"
 UNY_STEP1_URL = BASE + "/usr/bm/tr/aa/asmtAply/selectAsmtAplyUnyStep1.do"
 APLY_REFERER = BASE + "/usr/bm/tr/aa/asmtAply"
+
+DETAIL_API = BASE + "/usr/bg/ba/ma/bsnsPbanc/selectBsnsPbancDtlPage.do"
 
 RCPT_STTS = {"1": "접수중", "2": "접수예정", "3": "마감"}
 # 공고문/보도자료 표기에 맞춘 표시명 (코드표 label 이 다를 때만)
@@ -85,6 +88,17 @@ def _fetch_page(page):
 
 def _json_headers(referer):
     return {"Content-Type": "application/json", "Referer": referer}
+
+
+def _preselected(pbancId, pbancSn):
+    """이미 심의가 끝난 기업만 신청하는 공고인지 상세 본문으로 확인. 실패하면 False."""
+    try:
+        info = post(DETAIL_API, json={"key": "info", "pbancId": pbancId, "pbancSn": pbancSn},
+                    headers=_json_headers(_detail_url(pbancId, pbancSn)), timeout=20).json()
+        body = (info.get("pbancInfo") or {}).get("pbancCn") or ""
+        return is_preselected(html.unescape(re.sub(r"<[^>]+>", " ", body)))
+    except Exception:  # noqa: BLE001
+        return False
 
 
 def _uny_sub_programs():
@@ -166,6 +180,9 @@ def run():
                 "url": url,
                 "tags": tags,
             })
+
+            if status in ("접수중", "접수예정") and _preselected(pbanc_id, pbanc_sn):
+                notices[-1]["preselected"] = True
 
             # 통합공고(접수중/접수예정)는 세부사업을 펼쳐 개별 항목으로 추가
             if is_uny and status in ("접수중", "접수예정"):

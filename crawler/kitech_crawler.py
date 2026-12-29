@@ -6,15 +6,16 @@
   - 컬럼: .no(번호) / .title a(제목, href=/pages/19?id=<글ID>&menuMode=READ&q=) / .date(등록일)
 상세: GET https://www.kitech.re.kr/pages/19?id=<글ID>&menuMode=READ  (200, 본문 확인)
 
-목록에 접수기간 컬럼이 없으므로 deadline 은 제목 안의 '(~9/22)' 같은 표기가 있을 때만
-등록일 연도를 기준으로 추정한다. 없으면 "".
+목록에 접수기간 컬럼이 없으므로 상세 본문의 '신청기간'을 읽는다. 본문에 없으면 제목 안의
+'(~9/22)' 같은 표기를 등록일 연도 기준으로 추정하고, 그것도 없으면 "".
 """
 import re
+from concurrent.futures import ThreadPoolExecutor
 
 try:
-    from common import get, auto_tags
+    from common import get, auto_tags, body_period
 except ImportError:
-    from crawler.common import get, auto_tags
+    from crawler.common import get, auto_tags, body_period
 
 from bs4 import BeautifulSoup
 
@@ -72,6 +73,16 @@ def _fetch_page(page):
     return rows
 
 
+def _detail_period(pid):
+    """상세 본문의 신청기간. 실패하면 ('', '') — 목록 수집은 계속한다."""
+    try:
+        r = get(DETAIL_URL.format(id=pid), timeout=20)
+        r.raise_for_status()
+        return body_period(BeautifulSoup(r.text, "html.parser").get_text(" "))
+    except Exception:  # noqa: BLE001
+        return "", ""
+
+
 def run():
     notices = []
     seen = set()
@@ -105,6 +116,12 @@ def run():
                 "url": DETAIL_URL.format(id=row["pid"]),
                 "tags": tags,
             })
+    with ThreadPoolExecutor(4) as pool:
+        periods = list(pool.map(_detail_period, [n["id"].split("_")[1] for n in notices]))
+    for n, (start, end) in zip(notices, periods):
+        if end:
+            n["deadline"] = end
+            n["period"] = f"{start} ~ {end}" if start else f"~ {end}"
     return notices
 
 

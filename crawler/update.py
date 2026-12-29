@@ -261,6 +261,8 @@ def main():
         it["stage"] = classify_stage(it.get("name"), it.get("src"))
         it["role"] = classify_role(it.get("name"), it.get("sub"))
         it["grade"], it["gradeWhy"] = classify_grade(it.get("name"), it.get("sub"))
+        if it.get("preselected"):   # 접수기간이 남았어도 새로 신청할 수 없는 공고
+            it["grade"], it["gradeWhy"] = "하", "대상 기업 확정"
         it["status"] = compute_status(it.get("period"), it.get("deadline"), today, it.get("status", ""))
 
     # 마감(deadline 경과) 공고 제거: IRIS 등 병합형 소스는 재수집 시 사라진 마감

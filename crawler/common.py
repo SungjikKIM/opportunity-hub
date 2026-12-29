@@ -251,7 +251,7 @@ _LOW_RULES = (
     ("교육·인력양성", ("대학", "산학", "인재", "연구인력", "전문인력", "부트캠프", "교육훈련", "첫경력")),
     ("기초연구", ("기초연구", "연구실(", "미래연구센터", "양자컴퓨터")),
     ("전시·판로", ("전시회", "산업전 ", "한국관", "시장개척", "판로", "쇼룸", "수출컨소시엄")),
-    ("행정 안내", ("평가 결과", "평가결과", "선정 결과", "선정결과", "평가기관", "운용사", "지정계획")),
+    ("행정 안내", ("평가 결과", "평가결과", "선정 결과", "선정결과", "평가기관", "운용사", "지정계획", "포상")),
 )
 _SMALL_SCALE = ("(기초", "_기초", "기초단계", "신규구축", "동일수준")
 
@@ -317,6 +317,54 @@ def classify_stage(title, src=""):
     if src == "수요조사":
         return "수요조사"
     return "본공고"
+
+
+# ── 상세 본문 판독 ─────────────────────────────────────────────────────
+# 접수기간이 남아 있어도 이미 뽑힌 기업만 신청할 수 있는 공고
+_PRESELECTED_RE = re.compile(
+    r"(심의|심사|선정)\s*(가|이)?\s*완료\s*된\s*\S*\s*(도입|참여|대상)?\s*기업|안내\s*받은\s*\S*\s*기업\S*\s*만"
+)
+_PERIOD_LABEL_RE = re.compile(r"(신청|접수|모집|제출)\s*(기간|기한)\s*[:：-]")
+_PERIOD_END_RE = re.compile(r"[□☐▢▪◦❍※■]|\s[-·]\s|신청\s*(자격|방법|서류)|(접수|제출)\s*방법|지원\s*(규모|기간)|/")
+_LOOSE_DATE_RE = re.compile(r"(?:(20\d{2}|\d{2})\s*\.\s*)?(\d{1,2})\s*\.\s*(\d{1,2})(?!\d)")
+_KO_DATE_RE = re.compile(r"(\d{4})\s*년\s*(\d{1,2})\s*월\s*(\d{1,2})\s*일")
+
+
+def is_preselected(body):
+    """본문에 '사전 심의 완료된 기업만 신청' 같은 제한이 있는지."""
+    return bool(_PRESELECTED_RE.search(re.sub(r"\s+", " ", body or "")))
+
+
+def body_period(body):
+    """상세 본문의 '신청기간 : 2026. 3. 9. ~ 2026. 3. 31.' → ('2026-03-09', '2026-03-31').
+
+    시작일이 없으면 첫 값이 ''. 마감일이 없거나(예산 소진 시까지 등) 못 읽으면 ('', '').
+    """
+    text = re.sub(r"\s+", " ", body or "")
+    best = ("", "")
+    for m in _PERIOD_LABEL_RE.finditer(text):
+        seg = text[m.end():m.end() + 90]
+        cut = _PERIOD_END_RE.search(seg)
+        seg = _KO_DATE_RE.sub(r"\1.\2.\3.", seg[:cut.start()] if cut else seg)
+        parts = re.split(r"[~∼～]", seg, maxsplit=1)
+        if len(parts) != 2:
+            continue
+        dates, year = [], None
+        for i, part in enumerate(parts):
+            d = _LOOSE_DATE_RE.search(part)
+            # '~ 예산소진 시까지 (1차 마감: ...)' 처럼 날짜보다 소진 문구가 먼저면 마감일 없음
+            if not d or (i == 1 and re.search("소진|상시", part[:d.start()])):
+                dates.append("")
+                continue
+            year = int(d.group(1)) if d.group(1) else year
+            if year is None or not (1 <= int(d.group(2)) <= 12 and 1 <= int(d.group(3)) <= 31):
+                dates.append("")
+                continue
+            year += 2000 if year < 100 else 0
+            dates.append(f"{year}-{int(d.group(2)):02d}-{int(d.group(3)):02d}")
+        if dates[1] and dates[1] > best[1]:   # 추가 모집 등 여러 번이면 가장 늦은 마감
+            best = (dates[0], dates[1])
+    return best
 
 
 # ── 접수 상태(status) ─────────────────────────────────────────────────
