@@ -256,7 +256,7 @@
     "deadline": "2026-12-31",
     "period": "2026-10-16 ~ 2026-12-31",
     "pubDate": "2026-10-16",
-    "status": "접수중",
+    "status": "마감",
     "src": "수요조사",
     "url": "https://srome.keit.re.kr/srome/biz/perform/opnnPrpsl/retrieveRndPlnnDtlView.do?sbjtPlnnAncmId=001018&prgmId=XPG201010000",
     "tags": [
@@ -3331,6 +3331,74 @@
     "domain": []
   },
   {
+    "id": "tipa_S02889_S8041_1",
+    "axis": "지원사업",
+    "name": "2027년도 5극3특 성장엔진 사업화 지원사업 모집 공고 (대경권)",
+    "sub": "5극3특 성장엔진 사업화 지원(대경권)",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "중소벤처기업부",
+    "agency": "중소기업기술정보진흥원",
+    "deadline": "2027-01-22",
+    "period": "2027-01-11 ~ 2027-01-22",
+    "pubDate": "2026-12-21",
+    "src": "TIPA",
+    "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do?buclYy=&ancmId=S02889&buclCd=S8041&dtlAncmSn=1&schdSe=MO5005&aplySn=1",
+    "tags": [
+      {
+        "text": "#TIPA",
+        "type": "agency"
+      },
+      {
+        "text": "#중기부",
+        "type": "ministry"
+      }
+    ],
+    "status": "예정",
+    "origin": "TIPA",
+    "stage": "본공고",
+    "role": "주관",
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음",
+    "alsoIn": [],
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "tipa_S02895_S8047_1",
+    "axis": "지원사업",
+    "name": "2027년도 5극3특 성장엔진 사업화 지원사업 모집 공고 (제주도)",
+    "sub": "5극3특 성장엔진 사업화 지원(제주도)",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "중소벤처기업부",
+    "agency": "중소기업기술정보진흥원",
+    "deadline": "2027-01-22",
+    "period": "2027-01-11 ~ 2027-01-22",
+    "pubDate": "2026-12-21",
+    "src": "TIPA",
+    "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do?buclYy=&ancmId=S02895&buclCd=S8047&dtlAncmSn=1&schdSe=MO5005&aplySn=1",
+    "tags": [
+      {
+        "text": "#TIPA",
+        "type": "agency"
+      },
+      {
+        "text": "#중기부",
+        "type": "ministry"
+      }
+    ],
+    "status": "예정",
+    "origin": "TIPA",
+    "stage": "본공고",
+    "role": "주관",
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음",
+    "alsoIn": [],
+    "sz": "small",
+    "domain": []
+  },
+  {
     "id": "sf_2027_N_0009_1",
     "axis": "지원사업",
     "name": "2027년 제조기반기업 공정자동화 구축 지원사업 공고",
@@ -3751,51 +3819,6 @@
     ]
   },
   {
-    "id": "sf_2026_N_0218_1",
-    "axis": "지원사업",
-    "name": "[농협경제지주] 대중소 상생형 스마트공장 구축지원사업_고도화",
-    "sub": "(상생형)고도화-농협경제지주",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "중소벤처기업부",
-    "agency": "중소기업기술정보진흥원",
-    "deadline": "2026-12-31",
-    "period": "2026-10-01 ~ 2026-12-31",
-    "pubDate": "2026-10-01",
-    "status": "접수중",
-    "src": "스마트공장닷컴",
-    "url": "https://www.smart-factory.kr/usr/bg/ba/ma/bsnsPbancDtl?pbancId=2026-N-0218&pbancSn=1",
-    "tags": [
-      {
-        "text": "#중기부",
-        "type": "ministry"
-      },
-      {
-        "text": "#TIPA",
-        "type": "agency"
-      },
-      {
-        "text": "#상생협력",
-        "type": "biztype"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "preselected": true,
-    "origin": "스마트공장닷컴",
-    "stage": "본공고",
-    "role": "공급기업",
-    "grade": "하",
-    "gradeWhy": "대상 기업 확정",
-    "sz": "small",
-    "domain": [
-      "AX/DX 솔루션 공급",
-      "스마트공장·제조현장 구축"
-    ]
-  },
-  {
     "id": "kitech_14463",
     "axis": "지원사업",
     "name": "[중소조선연구원] 2027년 중소조선스마트생산혁신지원사업 수요기업 공모(1차) (~1/29)",
@@ -3897,7 +3920,7 @@
         "type": "ministry"
       }
     ],
-    "status": "예정",
+    "status": "접수중",
     "origin": "KIAT",
     "stage": "본공고",
     "role": "주관",
@@ -4638,107 +4661,6 @@
     "grade": "하",
     "gradeWhy": "제조 관련 언급 없음",
     "status": "접수중",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "tipa_S02889_S8041_1",
-    "axis": "지원사업",
-    "name": "2027년도 5극3특 성장엔진 사업화 지원사업 모집 공고 (대경권)",
-    "sub": "5극3특 성장엔진 사업화 지원(대경권)",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "중소벤처기업부",
-    "agency": "중소기업기술정보진흥원",
-    "deadline": "2027-01-22",
-    "period": "2027-01-11 ~ 2027-01-22",
-    "pubDate": "2026-12-21",
-    "src": "TIPA",
-    "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do?buclYy=&ancmId=S02889&buclCd=S8041&dtlAncmSn=1&schdSe=MO5005&aplySn=1",
-    "tags": [
-      {
-        "text": "#TIPA",
-        "type": "agency"
-      },
-      {
-        "text": "#중기부",
-        "type": "ministry"
-      }
-    ],
-    "status": "예정",
-    "origin": "TIPA",
-    "stage": "본공고",
-    "role": "주관",
-    "grade": "하",
-    "gradeWhy": "제조 관련 언급 없음",
-    "alsoIn": [],
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "tipa_S02895_S8047_1",
-    "axis": "지원사업",
-    "name": "2027년도 5극3특 성장엔진 사업화 지원사업 모집 공고 (제주도)",
-    "sub": "5극3특 성장엔진 사업화 지원(제주도)",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "중소벤처기업부",
-    "agency": "중소기업기술정보진흥원",
-    "deadline": "2027-01-22",
-    "period": "2027-01-11 ~ 2027-01-22",
-    "pubDate": "2026-12-21",
-    "src": "TIPA",
-    "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do?buclYy=&ancmId=S02895&buclCd=S8047&dtlAncmSn=1&schdSe=MO5005&aplySn=1",
-    "tags": [
-      {
-        "text": "#TIPA",
-        "type": "agency"
-      },
-      {
-        "text": "#중기부",
-        "type": "ministry"
-      }
-    ],
-    "status": "예정",
-    "origin": "TIPA",
-    "stage": "본공고",
-    "role": "주관",
-    "grade": "하",
-    "gradeWhy": "제조 관련 언급 없음",
-    "alsoIn": [],
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "tipa_S02847_S6041_12",
-    "axis": "지원사업",
-    "name": "2026년 중소기업 연구인력지원사업(파견) 12월 공고",
-    "sub": "공공연연구인력파견지원(참여기업접수용)",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "중소벤처기업부",
-    "agency": "중소기업기술정보진흥원",
-    "deadline": "2026-12-31",
-    "period": "2026-12-01 ~ 2026-12-31",
-    "pubDate": "2026-10-01",
-    "src": "TIPA",
-    "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do?buclYy=&ancmId=S02847&buclCd=S6041&dtlAncmSn=12&schdSe=MO5005&aplySn=1",
-    "tags": [
-      {
-        "text": "#TIPA",
-        "type": "agency"
-      },
-      {
-        "text": "#중기부",
-        "type": "ministry"
-      }
-    ],
-    "status": "접수중",
-    "origin": "TIPA",
-    "stage": "본공고",
-    "role": "주관",
-    "grade": "하",
-    "gradeWhy": "교육·인력양성",
     "sz": "small",
     "domain": []
   },
@@ -6175,143 +6097,6 @@
     ]
   },
   {
-    "id": "itcog_AI타임스_f17361f218",
-    "axis": "IT회사 동향",
-    "name": "테슬라, 첫 '사이버캡' 개인 고객에 인도...차량 4000만원·월 40만원",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-24",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "테슬라",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218846",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "itcog_AI타임스_6065c229b5",
-    "axis": "IT회사 동향",
-    "name": "Z.ai, 루프 트랜스포머 'GLM-5.4' 가중치 공개...엔비디아도 가세",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-24",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "엔비디아",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218835",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "itcog_AI타임스_2c1ab7e603",
-    "axis": "IT회사 동향",
-    "name": "엔비디아, 올해 AI 생태계에 최소 93조 투자...내년 투자 속도 주목",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-24",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "엔비디아",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218827",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "itcog_AI타임스_f065975569",
-    "axis": "IT회사 동향",
-    "name": "중국 기업, 규제 대상 엔비디아 칩 6800억 구매 계약...공시에 드러나",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-24",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "엔비디아",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218824",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "itcog_AI타임스_63e69b6a93",
-    "axis": "IT회사 동향",
-    "name": "알트먼 \"오픈AI, AI 능력 개선 속도 상당히 늦춰\"...미 정부 개입 재차 촉구",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-24",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "오픈AI",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218823",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
     "id": "itcog_전자신문_863c1683c9",
     "axis": "IT회사 동향",
     "name": "“아마존 CEO, 오픈AI 비판 영화 '아티피셜' 배급포기 지시”",
@@ -6577,118 +6362,6 @@
     "origin": "IT동향(해외)",
     "sz": "small",
     "domain": []
-  },
-  {
-    "id": "itcog_AI타임스_a8cc2a17a3",
-    "axis": "IT회사 동향",
-    "name": "엔비디아, 휴머노이드 이동·조작 통합...GPT·스카이다이브로 제어",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-24",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "엔비디아",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218832",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "itcog_AI타임스_c37088e496",
-    "axis": "IT회사 동향",
-    "name": "오픈AI '닷츠', 이제 회의도 듣는다...후속 업무 알아서 준비",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-24",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "오픈AI",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218833",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "itcog_AI타임스_0a97d3f133",
-    "axis": "IT회사 동향",
-    "name": "월드랩스, 이미지 한 장으로 도시 규모 3D 공간 생성...텐센트도 가세",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-24",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "텐센트",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218851",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "itcog_AI타임스_2dec8f1838",
-    "axis": "IT회사 동향",
-    "name": "오픈AI, 금융용 챗GPT에 'GPT-6.3 아스트라' 적용...MS 오피스 연동 강화",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-24",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "MS",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218843",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
   },
   {
     "id": "itcog_AI타임스_dd09497317",
@@ -8560,8 +8233,426 @@
     "domain": []
   },
   {
+    "id": "itcog_전자신문_1e82437d55",
+    "axis": "IT회사 동향",
+    "name": "구글 이어 앤트로픽도 해킹 표적…AI 핵심기술 탈취 시도 잇따라",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "전자신문",
+    "deadline": "",
+    "pubDate": "2026-12-31",
+    "src": "전자신문",
+    "region": "global",
+    "company": "구글",
+    "url": "https://www.etnews.com/20261231000094",
+    "tags": [
+      {
+        "text": "#전자신문",
+        "type": "agency"
+      },
+      {
+        "text": "#AI",
+        "type": "domain"
+      }
+    ],
+    "origin": "IT동향(해외)",
+    "sz": "small",
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
+  },
+  {
+    "id": "itcog_전자신문_9347fd1405",
+    "axis": "IT회사 동향",
+    "name": "구글, 31일 韓 인앱결제 수수료 개편…업계 “정부 시정명령 취지 온전히 못 담아”",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "전자신문",
+    "deadline": "",
+    "pubDate": "2026-12-31",
+    "src": "전자신문",
+    "region": "global",
+    "company": "구글",
+    "url": "https://www.etnews.com/20261231000014",
+    "tags": [
+      {
+        "text": "#전자신문",
+        "type": "agency"
+      }
+    ],
+    "origin": "IT동향(해외)",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "itcog_전자신문_960ead6266",
+    "axis": "IT회사 동향",
+    "name": "SK하이닉스, ASML서 9.3조 규모 DUV 노광장비 도입…올해만 21조 베팅",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "전자신문",
+    "deadline": "",
+    "pubDate": "2026-12-30",
+    "src": "전자신문",
+    "region": "global",
+    "company": "ASML",
+    "url": "https://www.etnews.com/20261230000441",
+    "tags": [
+      {
+        "text": "#전자신문",
+        "type": "agency"
+      }
+    ],
+    "origin": "IT동향(해외)",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "itcog_AI타임스_df81b18fe7",
+    "axis": "IT회사 동향",
+    "name": "알리바바, '큐원 이미지 3.5' 출시...\"500번 수정해도 원본 유지\"",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "AI타임스",
+    "deadline": "",
+    "pubDate": "2026-12-31",
+    "src": "AI타임스",
+    "region": "global",
+    "company": "알리바바",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219068",
+    "tags": [
+      {
+        "text": "#AI타임스",
+        "type": "agency"
+      }
+    ],
+    "origin": "IT동향(해외)",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "itcog_AI타임스_16f4e27dc9",
+    "axis": "IT회사 동향",
+    "name": "바이트댄스, 첫 월드 모델 출시...가상세계 직접 설계·조종",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "AI타임스",
+    "deadline": "",
+    "pubDate": "2026-12-31",
+    "src": "AI타임스",
+    "region": "global",
+    "company": "바이트댄스",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219067",
+    "tags": [
+      {
+        "text": "#AI타임스",
+        "type": "agency"
+      }
+    ],
+    "origin": "IT동향(해외)",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "itcog_AI타임스_7f9551d7d1",
+    "axis": "IT회사 동향",
+    "name": "\"중국, 엔비디아 AI 칩 밀수 사실상 묵인\"...미국 수출 통제 실효성 도마",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "AI타임스",
+    "deadline": "",
+    "pubDate": "2026-12-31",
+    "src": "AI타임스",
+    "region": "global",
+    "company": "엔비디아",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219064",
+    "tags": [
+      {
+        "text": "#AI타임스",
+        "type": "agency"
+      },
+      {
+        "text": "#AI",
+        "type": "domain"
+      }
+    ],
+    "origin": "IT동향(해외)",
+    "sz": "small",
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
+  },
+  {
+    "id": "itcog_AI타임스_4c57ebabfa",
+    "axis": "IT회사 동향",
+    "name": "오라클, 오픈AI 자체 칩 구매에 21조원 대출 확보...브로드컴, 엔비디아 압박",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "AI타임스",
+    "deadline": "",
+    "pubDate": "2026-12-31",
+    "src": "AI타임스",
+    "region": "global",
+    "company": "엔비디아",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219062",
+    "tags": [
+      {
+        "text": "#AI타임스",
+        "type": "agency"
+      },
+      {
+        "text": "#AI",
+        "type": "domain"
+      }
+    ],
+    "origin": "IT동향(해외)",
+    "sz": "small",
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
+  },
+  {
+    "id": "itcog_AI타임스_722b045217",
+    "axis": "IT회사 동향",
+    "name": "화웨이, 연매출 사상 첫 1조위안 돌파 전망...내년 AI 인프라 투자 집중",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "AI타임스",
+    "deadline": "",
+    "pubDate": "2026-12-31",
+    "src": "AI타임스",
+    "region": "global",
+    "company": "화웨이",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219061",
+    "tags": [
+      {
+        "text": "#AI타임스",
+        "type": "agency"
+      },
+      {
+        "text": "#AI",
+        "type": "domain"
+      }
+    ],
+    "origin": "IT동향(해외)",
+    "sz": "small",
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
+  },
+  {
+    "id": "itcog_AI타임스_6a3120fe42",
+    "axis": "IT회사 동향",
+    "name": "오픈AI, 반도체 공장 건설 가능성도 열어둬...AI 인프라 수직계열화",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "AI타임스",
+    "deadline": "",
+    "pubDate": "2026-12-31",
+    "src": "AI타임스",
+    "region": "global",
+    "company": "오픈AI",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219050",
+    "tags": [
+      {
+        "text": "#AI타임스",
+        "type": "agency"
+      },
+      {
+        "text": "#AI",
+        "type": "domain"
+      },
+      {
+        "text": "#반도체·전자",
+        "type": "domain"
+      }
+    ],
+    "origin": "IT동향(해외)",
+    "sz": "small",
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
+  },
+  {
+    "id": "itcog_AI타임스_23650f3fb6",
+    "axis": "IT회사 동향",
+    "name": "앤트로픽도 해킹 표적...구글과 비슷한 시기 침입 차단",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "AI타임스",
+    "deadline": "",
+    "pubDate": "2026-12-31",
+    "src": "AI타임스",
+    "region": "global",
+    "company": "구글",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219037",
+    "tags": [
+      {
+        "text": "#AI타임스",
+        "type": "agency"
+      }
+    ],
+    "origin": "IT동향(해외)",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "itcog_AI타임스_464bbee571",
+    "axis": "IT회사 동향",
+    "name": "구글, '차세대 AI 히트작' 찾기...엔지니어 1~2명씩 투입해 신제품 개발",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "AI타임스",
+    "deadline": "",
+    "pubDate": "2026-12-30",
+    "src": "AI타임스",
+    "region": "global",
+    "company": "구글",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219021",
+    "tags": [
+      {
+        "text": "#AI타임스",
+        "type": "agency"
+      },
+      {
+        "text": "#AI",
+        "type": "domain"
+      }
+    ],
+    "origin": "IT동향(해외)",
+    "sz": "small",
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
+  },
+  {
+    "id": "hk_2027010150437",
+    "name": "SK하이닉스 용인 팹에 용수 공급 시작…하루 최대 26만5000톤",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2027-01-01",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/2027010150437",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "반도체·전자",
+    "origin": "한경산업",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "hk_202612314112",
+    "name": "'삼전닉스 직원들 7억씩 받는다는데'…속 타는 사장님들",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2027-01-01",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/202612314112i",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "반도체·전자",
+    "origin": "한경산업",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "hk_2026123143207",
+    "name": "연봉 1억 직원 성과급 얼마길래…삼성SDS 노조 '부글'",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-31",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/2026123143207",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      }
+    ],
+    "axis": "IT회사 동향",
+    "region": "domestic",
+    "company": "삼성SDS",
+    "origin": "한경산업",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "hk_2026123140761",
+    "name": "세상을 바꾸겠다던 AI 천재들마저…인류에 닥칠 '재앙' 경고",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-31",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/2026123140761",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      },
+      {
+        "text": "#AI",
+        "type": "domain"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "AI",
+    "origin": "한경산업",
+    "sz": "small",
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
+  },
+  {
     "id": "hk_2026123139401",
-    "name": "\"글로벌 반도체社 잡자\"…지자체 '현금 유치전'",
+    "name": "한국서 9조원 벌고도…韓 정부에 '1000억' 달라는 이 회사",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
@@ -8575,10 +8666,6 @@
       {
         "text": "#한경",
         "type": "agency"
-      },
-      {
-        "text": "#반도체·전자",
-        "type": "domain"
       }
     ],
     "axis": "산업별 뉴스",
@@ -9527,71 +9614,45 @@
     "domain": []
   },
   {
-    "id": "hk_2026122740881",
-    "name": "LG, B2B 전용 AI홈 '씽큐 프로' 국내 출시",
+    "id": "hk_202612313740",
+    "name": "4000만원대 전기차 내놓더니 '불티'…1위 쏘렌토마저 제쳤다",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "한경",
     "deadline": "",
-    "pubDate": "2026-12-27",
+    "pubDate": "2027-01-01",
     "src": "한경",
-    "url": "https://www.hankyung.com/article/2026122740881",
+    "url": "https://www.hankyung.com/article/202612313740g",
     "tags": [
       {
         "text": "#한경",
         "type": "agency"
       },
       {
-        "text": "#AI",
+        "text": "#모빌리티·자동차",
         "type": "domain"
       }
     ],
     "axis": "산업별 뉴스",
-    "category": "AI",
-    "origin": "한경산업",
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "hk_2026122741091",
-    "name": "\"1위 못 뺏겨\"…SK하이닉스, HBM 속도전",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-12-27",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026122741091",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "반도체·전자",
+    "category": "모빌리티·자동차",
     "origin": "한경산업",
     "sz": "small",
     "domain": []
   },
   {
-    "id": "hk_2026122741891",
-    "name": "SK하이닉스, HBM4E 8단 조기 양산",
+    "id": "hk_2026123140531",
+    "name": "자율차 해킹땐 'CEO 해임' 법안 논란",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "한경",
     "deadline": "",
-    "pubDate": "2026-12-27",
+    "pubDate": "2026-12-31",
     "src": "한경",
-    "url": "https://www.hankyung.com/article/2026122741891",
+    "url": "https://www.hankyung.com/article/2026123140531",
     "tags": [
       {
         "text": "#한경",
@@ -9599,31 +9660,7 @@
       }
     ],
     "axis": "산업별 뉴스",
-    "category": "반도체·전자",
-    "origin": "한경산업",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_202612273664",
-    "name": "SK하이닉스, HBM4E 8단 개발 완료…양산 체제 돌입",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-12-27",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/202612273664i",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "반도체·전자",
+    "category": "모빌리티·자동차",
     "origin": "한경산업",
     "sz": "small",
     "domain": []
@@ -10371,53 +10408,21 @@
     "domain": []
   },
   {
-    "id": "hk_2026122414251",
-    "name": "골드만삭스, 티맵모빌리티 인수 본계약 체결",
+    "id": "hk_2026123140501",
+    "name": "\"中, 친환경 선박도 추월하려해\"…HD현대 정기선, 위기의식 주문",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "한경",
     "deadline": "",
-    "pubDate": "2026-12-24",
+    "pubDate": "2026-12-31",
     "src": "한경",
-    "url": "https://www.hankyung.com/article/2026122414251",
+    "url": "https://www.hankyung.com/article/2026123140501",
     "tags": [
       {
         "text": "#한경",
         "type": "agency"
-      },
-      {
-        "text": "#모빌리티·자동차",
-        "type": "domain"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "모빌리티·자동차",
-    "origin": "한경산업",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_202612249557",
-    "name": "\"유학·여행 수요가 이끌었다\"…트리니티항공, 시드니 노선 4년간 45만명 탑승",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-12-24",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/202612249557g",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      },
-      {
-        "text": "#소재·에너지",
-        "type": "domain"
       }
     ],
     "axis": "산업별 뉴스",
@@ -10425,6 +10430,66 @@
     "origin": "한경산업",
     "sz": "small",
     "domain": []
+  },
+  {
+    "id": "hk_2026123140471",
+    "name": "효성 조현준 \"AI 에이스 인재 길러야\"",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-31",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/2026123140471",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      },
+      {
+        "text": "#AI",
+        "type": "domain"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "AI",
+    "origin": "한경산업",
+    "sz": "small",
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
+  },
+  {
+    "id": "hk_2026123140521",
+    "name": "KAI, 공군에 'KF-21' 8대 인도…연간 납품 목표 달성",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-31",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/2026123140521",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      },
+      {
+        "text": "#AI",
+        "type": "domain"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "AI",
+    "origin": "한경산업",
+    "sz": "small",
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
   },
   {
     "id": "hk_202612313786",
@@ -10686,100 +10751,6 @@
     "domain": []
   },
   {
-    "id": "hk_2026122414241",
-    "name": "LIG D&A, 방사청서 총 3200억 계약 수주",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-12-24",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026122414241",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "소재·에너지",
-    "origin": "한경산업",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_2026122414231",
-    "name": "HD한국조선 \"올해 수주 242억弗…목표 초과 달성\"",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-12-24",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026122414231",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      },
-      {
-        "text": "#소재·에너지",
-        "type": "domain"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "소재·에너지",
-    "origin": "한경산업",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_202612249871",
-    "name": "현대제철 'H ONE' 용접 H형강 출하…AI DC·반도체 팹 공략",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-12-24",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/202612249871i",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      },
-      {
-        "text": "#철강",
-        "type": "domain"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      },
-      {
-        "text": "#반도체·전자",
-        "type": "domain"
-      },
-      {
-        "text": "#소재·에너지",
-        "type": "domain"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "철강",
-    "origin": "한경산업",
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
     "id": "hk_202612238536",
     "name": "한화시스템, 레이저 대공무기 '천광' 추가 양산 계약…1653억원 규모",
     "sub": "",
@@ -10800,6 +10771,60 @@
     "axis": "IT회사 동향",
     "region": "domestic",
     "company": "한화시스템",
+    "origin": "한경산업",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "hk_202701015017",
+    "name": "AI 회의론에도 K전력기기 수주 릴레이…노후망 교체·리쇼어링 업고 질주",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2027-01-01",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/202701015017i",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      },
+      {
+        "text": "#AI",
+        "type": "domain"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "AI",
+    "origin": "한경산업",
+    "sz": "small",
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
+  },
+  {
+    "id": "hk_2026123140511",
+    "name": "9조 들인 '샤힌 프로젝트' 상업가동 9개월 늦췄다",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "한경",
+    "deadline": "",
+    "pubDate": "2026-12-31",
+    "src": "한경",
+    "url": "https://www.hankyung.com/article/2026123140511",
+    "tags": [
+      {
+        "text": "#한경",
+        "type": "agency"
+      }
+    ],
+    "axis": "산업별 뉴스",
+    "category": "석유화학",
     "origin": "한경산업",
     "sz": "small",
     "domain": []
@@ -11121,129 +11146,76 @@
     "domain": []
   },
   {
-    "id": "hk_2026122414301",
-    "name": "3분기 정유사 '최고가격 손실보전' 1조원 확정",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-12-24",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026122414301",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      },
-      {
-        "text": "#석유화학",
-        "type": "domain"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "석유화학",
-    "origin": "한경산업",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "itcog_전자신문_1e82437d55",
+    "id": "itcog_전자신문_9dce98f359",
     "axis": "IT회사 동향",
-    "name": "구글 이어 앤트로픽도 해킹 표적…AI 핵심기술 탈취 시도 잇따라",
+    "name": "서울대 구글 메일 개인정보 유출…대학가 사이버 보안 비상",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "전자신문",
     "deadline": "",
-    "pubDate": "2026-12-31",
+    "pubDate": "2027-01-01",
     "src": "전자신문",
     "region": "global",
     "company": "구글",
-    "url": "https://www.etnews.com/20261231000094",
+    "url": "https://www.etnews.com/20270101000088",
     "tags": [
       {
         "text": "#전자신문",
         "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
       }
     ],
     "origin": "IT동향(해외)",
     "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
+    "domain": []
   },
   {
-    "id": "itcog_전자신문_9347fd1405",
+    "id": "itcog_전자신문_beea202839",
     "axis": "IT회사 동향",
-    "name": "구글, 31일 韓 인앱결제 수수료 개편…업계 “정부 시정명령 취지 온전히 못 담아”",
+    "name": "MS AI CEO “올해 국가 핵심 기반시설 해킹·AI 통제 상실 사고 발생할 것”",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "전자신문",
     "deadline": "",
-    "pubDate": "2026-12-31",
+    "pubDate": "2027-01-01",
     "src": "전자신문",
     "region": "global",
-    "company": "구글",
-    "url": "https://www.etnews.com/20261231000014",
+    "company": "MS",
+    "url": "https://www.etnews.com/20270101000036",
     "tags": [
       {
         "text": "#전자신문",
         "type": "agency"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "itcog_전자신문_960ead6266",
-    "axis": "IT회사 동향",
-    "name": "SK하이닉스, ASML서 9.3조 규모 DUV 노광장비 도입…올해만 21조 베팅",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "전자신문",
-    "deadline": "",
-    "pubDate": "2026-12-30",
-    "src": "전자신문",
-    "region": "global",
-    "company": "ASML",
-    "url": "https://www.etnews.com/20261230000441",
-    "tags": [
+      },
       {
-        "text": "#전자신문",
-        "type": "agency"
+        "text": "#AI",
+        "type": "domain"
       }
     ],
     "origin": "IT동향(해외)",
     "sz": "small",
-    "domain": []
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
   },
   {
-    "id": "itcog_AI타임스_df81b18fe7",
+    "id": "itcog_AI타임스_f7a9222f80",
     "axis": "IT회사 동향",
-    "name": "알리바바, '큐원 이미지 3.5' 출시...\"500번 수정해도 원본 유지\"",
+    "name": "MS, GPT-6 사이버에 육박하는 보안 모델 출시...추론 비용 9분의 1",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "AI타임스",
     "deadline": "",
-    "pubDate": "2026-12-31",
+    "pubDate": "2027-01-01",
     "src": "AI타임스",
     "region": "global",
-    "company": "알리바바",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=219068",
+    "company": "MS",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219087",
     "tags": [
       {
         "text": "#AI타임스",
@@ -11255,20 +11227,20 @@
     "domain": []
   },
   {
-    "id": "itcog_AI타임스_16f4e27dc9",
+    "id": "itcog_AI타임스_b7a24c307b",
     "axis": "IT회사 동향",
-    "name": "바이트댄스, 첫 월드 모델 출시...가상세계 직접 설계·조종",
+    "name": "테슬라, '옵티머스 3세대' 공개...원격 조종 없이 축구·물체 운반",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "AI타임스",
     "deadline": "",
-    "pubDate": "2026-12-31",
+    "pubDate": "2027-01-01",
     "src": "AI타임스",
     "region": "global",
-    "company": "바이트댄스",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=219067",
+    "company": "테슬라",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219089",
     "tags": [
       {
         "text": "#AI타임스",
@@ -11280,20 +11252,20 @@
     "domain": []
   },
   {
-    "id": "itcog_AI타임스_7f9551d7d1",
+    "id": "itcog_AI타임스_7ff447715e",
     "axis": "IT회사 동향",
-    "name": "\"중국, 엔비디아 AI 칩 밀수 사실상 묵인\"...미국 수출 통제 실효성 도마",
+    "name": "엔비디아, AI 칩 연산량 점유율 63%...구글 TPU 25%로 추격",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "AI타임스",
     "deadline": "",
-    "pubDate": "2026-12-31",
+    "pubDate": "2027-01-01",
     "src": "AI타임스",
     "region": "global",
     "company": "엔비디아",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=219064",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219090",
     "tags": [
       {
         "text": "#AI타임스",
@@ -11311,82 +11283,20 @@
     ]
   },
   {
-    "id": "itcog_AI타임스_4c57ebabfa",
+    "id": "itcog_AI타임스_564dde6889",
     "axis": "IT회사 동향",
-    "name": "오라클, 오픈AI 자체 칩 구매에 21조원 대출 확보...브로드컴, 엔비디아 압박",
+    "name": "앤트로픽 이어 오픈AI도 소스코드 무단 전송...6개월 만에 차단",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
     "ministry": "",
     "agency": "AI타임스",
     "deadline": "",
-    "pubDate": "2026-12-31",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "엔비디아",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=219062",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "itcog_AI타임스_722b045217",
-    "axis": "IT회사 동향",
-    "name": "화웨이, 연매출 사상 첫 1조위안 돌파 전망...내년 AI 인프라 투자 집중",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-31",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "화웨이",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=219061",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "itcog_AI타임스_6a3120fe42",
-    "axis": "IT회사 동향",
-    "name": "오픈AI, 반도체 공장 건설 가능성도 열어둬...AI 인프라 수직계열화",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-31",
+    "pubDate": "2027-01-01",
     "src": "AI타임스",
     "region": "global",
     "company": "오픈AI",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=219050",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219084",
     "tags": [
       {
         "text": "#AI타임스",
@@ -11394,10 +11304,6 @@
       },
       {
         "text": "#AI",
-        "type": "domain"
-      },
-      {
-        "text": "#반도체·전자",
         "type": "domain"
       }
     ],
@@ -11408,9 +11314,9 @@
     ]
   },
   {
-    "id": "itcog_AI타임스_23650f3fb6",
+    "id": "itcog_AI타임스_a65f065ef0",
     "axis": "IT회사 동향",
-    "name": "앤트로픽도 해킹 표적...구글과 비슷한 시기 침입 차단",
+    "name": "MS 개발자, 앱 개발을 '잔디 깎기'에 비유...\"코딩 기술 거의 쓸모없어\"",
     "sub": "",
     "perProject": "",
     "totalBudget": "-",
@@ -11420,8 +11326,8 @@
     "pubDate": "2026-12-31",
     "src": "AI타임스",
     "region": "global",
-    "company": "구글",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=219037",
+    "company": "MS",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219078",
     "tags": [
       {
         "text": "#AI타임스",
@@ -11431,36 +11337,5 @@
     "origin": "IT동향(해외)",
     "sz": "small",
     "domain": []
-  },
-  {
-    "id": "itcog_AI타임스_464bbee571",
-    "axis": "IT회사 동향",
-    "name": "구글, '차세대 AI 히트작' 찾기...엔지니어 1~2명씩 투입해 신제품 개발",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-30",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "구글",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=219021",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
   }
 ]
