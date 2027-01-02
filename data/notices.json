@@ -3331,74 +3331,6 @@
     "domain": []
   },
   {
-    "id": "tipa_S02889_S8041_1",
-    "axis": "지원사업",
-    "name": "2027년도 5극3특 성장엔진 사업화 지원사업 모집 공고 (대경권)",
-    "sub": "5극3특 성장엔진 사업화 지원(대경권)",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "중소벤처기업부",
-    "agency": "중소기업기술정보진흥원",
-    "deadline": "2027-01-22",
-    "period": "2027-01-11 ~ 2027-01-22",
-    "pubDate": "2026-12-21",
-    "src": "TIPA",
-    "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do?buclYy=&ancmId=S02889&buclCd=S8041&dtlAncmSn=1&schdSe=MO5005&aplySn=1",
-    "tags": [
-      {
-        "text": "#TIPA",
-        "type": "agency"
-      },
-      {
-        "text": "#중기부",
-        "type": "ministry"
-      }
-    ],
-    "status": "예정",
-    "origin": "TIPA",
-    "stage": "본공고",
-    "role": "주관",
-    "grade": "하",
-    "gradeWhy": "제조 관련 언급 없음",
-    "alsoIn": [],
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "tipa_S02895_S8047_1",
-    "axis": "지원사업",
-    "name": "2027년도 5극3특 성장엔진 사업화 지원사업 모집 공고 (제주도)",
-    "sub": "5극3특 성장엔진 사업화 지원(제주도)",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "중소벤처기업부",
-    "agency": "중소기업기술정보진흥원",
-    "deadline": "2027-01-22",
-    "period": "2027-01-11 ~ 2027-01-22",
-    "pubDate": "2026-12-21",
-    "src": "TIPA",
-    "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do?buclYy=&ancmId=S02895&buclCd=S8047&dtlAncmSn=1&schdSe=MO5005&aplySn=1",
-    "tags": [
-      {
-        "text": "#TIPA",
-        "type": "agency"
-      },
-      {
-        "text": "#중기부",
-        "type": "ministry"
-      }
-    ],
-    "status": "예정",
-    "origin": "TIPA",
-    "stage": "본공고",
-    "role": "주관",
-    "grade": "하",
-    "gradeWhy": "제조 관련 언급 없음",
-    "alsoIn": [],
-    "sz": "small",
-    "domain": []
-  },
-  {
     "id": "sf_2027_N_0009_1",
     "axis": "지원사업",
     "name": "2027년 제조기반기업 공정자동화 구축 지원사업 공고",
@@ -4665,6 +4597,74 @@
     "domain": []
   },
   {
+    "id": "tipa_S02889_S8041_1",
+    "axis": "지원사업",
+    "name": "2027년도 5극3특 성장엔진 사업화 지원사업 모집 공고 (대경권)",
+    "sub": "5극3특 성장엔진 사업화 지원(대경권)",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "중소벤처기업부",
+    "agency": "중소기업기술정보진흥원",
+    "deadline": "2027-01-22",
+    "period": "2027-01-11 ~ 2027-01-22",
+    "pubDate": "2026-12-21",
+    "src": "TIPA",
+    "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do?buclYy=&ancmId=S02889&buclCd=S8041&dtlAncmSn=1&schdSe=MO5005&aplySn=1",
+    "tags": [
+      {
+        "text": "#TIPA",
+        "type": "agency"
+      },
+      {
+        "text": "#중기부",
+        "type": "ministry"
+      }
+    ],
+    "status": "예정",
+    "origin": "TIPA",
+    "stage": "본공고",
+    "role": "주관",
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음",
+    "alsoIn": [],
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "tipa_S02895_S8047_1",
+    "axis": "지원사업",
+    "name": "2027년도 5극3특 성장엔진 사업화 지원사업 모집 공고 (제주도)",
+    "sub": "5극3특 성장엔진 사업화 지원(제주도)",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "중소벤처기업부",
+    "agency": "중소기업기술정보진흥원",
+    "deadline": "2027-01-22",
+    "period": "2027-01-11 ~ 2027-01-22",
+    "pubDate": "2026-12-21",
+    "src": "TIPA",
+    "url": "https://www.smtech.go.kr/front/ifg/no/notice02_detail.do?buclYy=&ancmId=S02895&buclCd=S8047&dtlAncmSn=1&schdSe=MO5005&aplySn=1",
+    "tags": [
+      {
+        "text": "#TIPA",
+        "type": "agency"
+      },
+      {
+        "text": "#중기부",
+        "type": "ministry"
+      }
+    ],
+    "status": "예정",
+    "origin": "TIPA",
+    "stage": "본공고",
+    "role": "주관",
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음",
+    "alsoIn": [],
+    "sz": "small",
+    "domain": []
+  },
+  {
     "id": "kitech_14298",
     "axis": "지원사업",
     "name": "2026년 안산 제조업 로봇활용 공정자동화 수요조사(~3/31)",
@@ -5030,48 +5030,44 @@
     "domain": []
   },
   {
-    "id": "bizinfo_pbln_000000000128617",
+    "id": "bizinfo_pbln_000000000128644",
     "axis": "지원사업",
-    "name": "2027년 중소기업 계약학과 15기 신입생 추가모집 공고(단국대학교 경영대학원 글로벌e-SCM학과)",
+    "name": "2027년 1월 인도ㆍ동남아 해상운송 지원사업 공고",
+    "sub": "산업통상부",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "중소벤처기업부",
+    "agency": "한국무역협회",
+    "deadline": "2027-01-13",
+    "src": "BIZINFO",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128644",
+    "tags": [
+      {
+        "text": "#중기부",
+        "type": "ministry"
+      }
+    ],
+    "origin": "BIZINFO",
+    "stage": "본공고",
+    "role": "주관",
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음",
+    "status": "접수중",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "bizinfo_pbln_000000000128642",
+    "axis": "지원사업",
+    "name": "2027년 5극3특 성장엔진 사업화 지원사업 7개 권역 통합 신규과제 모집 수정 공고",
     "sub": "중소벤처기업부",
     "perProject": "확인 필요",
     "totalBudget": "-",
     "ministry": "중소벤처기업부",
-    "agency": "중소벤처기업진흥공단",
-    "deadline": "2027-01-19",
-    "src": "BIZINFO",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128617",
-    "tags": [
-      {
-        "text": "#중기부",
-        "type": "ministry"
-      },
-      {
-        "text": "#소재·에너지",
-        "type": "domain"
-      }
-    ],
-    "origin": "BIZINFO",
-    "stage": "본공고",
-    "role": "주관",
-    "grade": "하",
-    "gradeWhy": "교육·인력양성",
-    "status": "접수중",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "bizinfo_pbln_000000000128616",
-    "axis": "지원사업",
-    "name": "[경남] 2027년 중국 청도 농수산식품 수출상담회 참가업체 모집 공고",
-    "sub": "경상남도",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "중소벤처기업부",
-    "agency": "경남무역",
+    "agency": "중소기업기술정보진흥원",
     "deadline": "2027-01-22",
     "src": "BIZINFO",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128616",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128642",
     "tags": [
       {
         "text": "#중기부",
@@ -5081,32 +5077,32 @@
     "origin": "BIZINFO",
     "stage": "본공고",
     "role": "주관",
-    "grade": "중",
-    "gradeWhy": "제조산업",
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음",
     "status": "접수중",
     "sz": "small",
     "domain": []
   },
   {
-    "id": "bizinfo_pbln_000000000128614",
+    "id": "bizinfo_pbln_000000000128641",
     "axis": "지원사업",
-    "name": "2027년 해양환경 변화에 따른 로스해 해양보호구역의 생태계 반응 연구 사업 신규과제 선정계획 공고",
-    "sub": "해양수산부",
+    "name": "[전북] 2027년 1차 무역사절단(프랑스ㆍ스페인) 참여기업 모집 공고",
+    "sub": "전북특별자치도",
     "perProject": "확인 필요",
     "totalBudget": "-",
     "ministry": "중소벤처기업부",
-    "agency": "해양수산과학기술진흥원",
-    "deadline": "2027-02-05",
+    "agency": "전북특별자치도경제통상진흥원",
+    "deadline": "2027-01-12",
     "src": "BIZINFO",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128614",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128641",
     "tags": [
       {
         "text": "#중기부",
         "type": "ministry"
       },
       {
-        "text": "#소재·에너지",
-        "type": "domain"
+        "text": "#참여기관",
+        "type": "role"
       }
     ],
     "origin": "BIZINFO",
@@ -5119,67 +5115,40 @@
     "domain": []
   },
   {
-    "id": "bizinfo_pbln_000000000128612",
+    "id": "bizinfo_pbln_000000000128640",
     "axis": "지원사업",
-    "name": "2027년 해양생태계 신속 관측 및 정밀 진단 기술 개발 연구사업 신규과제 선정계획 공고",
-    "sub": "해양수산부",
+    "name": "[전북] 2027년 이탈리아 코스모프로프 볼로냐 뷰티 전시회 참여기업 모집 공고",
+    "sub": "전북특별자치도",
     "perProject": "확인 필요",
     "totalBudget": "-",
     "ministry": "중소벤처기업부",
-    "agency": "해양수산과학기술진흥원",
-    "deadline": "2027-02-01",
+    "agency": "전북특별자치도경제통상진흥원",
+    "deadline": "2027-01-07",
     "src": "BIZINFO",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128612",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128640",
     "tags": [
       {
         "text": "#중기부",
         "type": "ministry"
       },
       {
-        "text": "#소재·에너지",
-        "type": "domain"
+        "text": "#참여기관",
+        "type": "role"
       }
     ],
     "origin": "BIZINFO",
     "stage": "본공고",
     "role": "주관",
     "grade": "하",
-    "gradeWhy": "제조 관련 언급 없음",
+    "gradeWhy": "전시·판로",
     "status": "접수중",
     "sz": "small",
     "domain": []
   },
   {
-    "id": "bizinfo_pbln_000000000128610",
+    "id": "bizinfo_pbln_000000000128639",
     "axis": "지원사업",
-    "name": "2027년 신규 블루카본(갯벌, 해조류, 조하대퇴적물 등) 산정 고도화 및 활용 기술 개발 연구 사업 신규과제 선정계획 공고",
-    "sub": "해양수산부",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "중소벤처기업부",
-    "agency": "해양수산과학기술진흥원",
-    "deadline": "2027-02-01",
-    "src": "BIZINFO",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128610",
-    "tags": [
-      {
-        "text": "#중기부",
-        "type": "ministry"
-      }
-    ],
-    "origin": "BIZINFO",
-    "stage": "본공고",
-    "role": "주관",
-    "grade": "하",
-    "gradeWhy": "제조 관련 언급 없음",
-    "status": "접수중",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "bizinfo_pbln_000000000128609",
-    "axis": "지원사업",
-    "name": "2027년 해양 전략광물 정밀 자원량 평가 및 환경관리 기술 개발 사업 신규과제 선정계획 공고",
+    "name": "2027년 에이전틱 AI 기반 차세대 항만운영 기술개발사업 신규과제 선정계획 공고",
     "sub": "해양수산부",
     "perProject": "확인 필요",
     "totalBudget": "-",
@@ -5187,96 +5156,15 @@
     "agency": "해양수산과학기술진흥원",
     "deadline": "2027-02-02",
     "src": "BIZINFO",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128609",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128639",
     "tags": [
       {
         "text": "#중기부",
         "type": "ministry"
       },
       {
-        "text": "#소재·에너지",
-        "type": "domain"
-      }
-    ],
-    "origin": "BIZINFO",
-    "stage": "본공고",
-    "role": "주관",
-    "grade": "중",
-    "gradeWhy": "제조산업",
-    "status": "접수중",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "bizinfo_pbln_000000000128606",
-    "axis": "지원사업",
-    "name": "2027년 양자산업협력사업 시행계획 수시 재공고",
-    "sub": "산업통상부",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "중소벤처기업부",
-    "agency": "직접수행",
-    "deadline": "2027-01-04",
-    "src": "BIZINFO",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128606",
-    "tags": [
-      {
-        "text": "#중기부",
-        "type": "ministry"
-      }
-    ],
-    "origin": "BIZINFO",
-    "stage": "본공고",
-    "role": "주관",
-    "grade": "하",
-    "gradeWhy": "제조 관련 언급 없음",
-    "status": "접수중",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "bizinfo_pbln_000000000128604",
-    "axis": "지원사업",
-    "name": "2027년 공공기술기반 시장연계 창업탐색 지원사업 시행 공고",
-    "sub": "과학기술정보통신부",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "중소벤처기업부",
-    "agency": "과학기술사업화진흥원",
-    "deadline": "2027-01-20",
-    "src": "BIZINFO",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128604",
-    "tags": [
-      {
-        "text": "#중기부",
-        "type": "ministry"
-      }
-    ],
-    "origin": "BIZINFO",
-    "stage": "본공고",
-    "role": "주관",
-    "grade": "하",
-    "gradeWhy": "창업",
-    "status": "접수중",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "bizinfo_pbln_000000000128602",
-    "axis": "지원사업",
-    "name": "2027년 CIS AI시티 로드쇼(우즈베키스탄) 참가기업 모집 공고",
-    "sub": "산업통상부",
-    "perProject": "확인 필요",
-    "totalBudget": "-",
-    "ministry": "중소벤처기업부",
-    "agency": "대한무역투자진흥공사",
-    "deadline": "2027-01-22",
-    "src": "BIZINFO",
-    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128602",
-    "tags": [
-      {
-        "text": "#중기부",
-        "type": "ministry"
+        "text": "#기술개발",
+        "type": "biztype"
       },
       {
         "text": "#AI",
@@ -5293,6 +5181,128 @@
     "domain": [
       "AI·피지컬AI R&D"
     ]
+  },
+  {
+    "id": "bizinfo_pbln_000000000128637",
+    "axis": "지원사업",
+    "name": "2027년 수산물 스마트가공 고도화를 위한 Physical AI 적용 기술개발 사업 신규과제 선정계획 공고",
+    "sub": "해양수산부",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "중소벤처기업부",
+    "agency": "해양수산과학기술진흥원",
+    "deadline": "2027-02-01",
+    "src": "BIZINFO",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128637",
+    "tags": [
+      {
+        "text": "#중기부",
+        "type": "ministry"
+      },
+      {
+        "text": "#기술개발",
+        "type": "biztype"
+      },
+      {
+        "text": "#AI",
+        "type": "domain"
+      }
+    ],
+    "origin": "BIZINFO",
+    "stage": "본공고",
+    "role": "주관",
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음",
+    "status": "접수중",
+    "sz": "small",
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
+  },
+  {
+    "id": "bizinfo_pbln_000000000128636",
+    "axis": "지원사업",
+    "name": "2027년 1차 보건의료기술 연구개발사업 신규지원 대상과제 통합 공고",
+    "sub": "보건복지부",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "중소벤처기업부",
+    "agency": "한국보건산업진흥원",
+    "deadline": "2027-01-29",
+    "src": "BIZINFO",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128636",
+    "tags": [
+      {
+        "text": "#중기부",
+        "type": "ministry"
+      }
+    ],
+    "origin": "BIZINFO",
+    "stage": "본공고",
+    "role": "주관",
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음",
+    "status": "접수중",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "bizinfo_pbln_000000000128633",
+    "axis": "지원사업",
+    "name": "2027년 미래환경기업 육성 지원사업(기후테크) 추진계획 공고",
+    "sub": "지식재산처",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "중소벤처기업부",
+    "agency": "한국환경산업기술원",
+    "deadline": "2027-02-01",
+    "src": "BIZINFO",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128633",
+    "tags": [
+      {
+        "text": "#중기부",
+        "type": "ministry"
+      }
+    ],
+    "origin": "BIZINFO",
+    "stage": "본공고",
+    "role": "주관",
+    "grade": "하",
+    "gradeWhy": "제조 관련 언급 없음",
+    "status": "접수중",
+    "sz": "small",
+    "domain": []
+  },
+  {
+    "id": "bizinfo_pbln_000000000128630",
+    "axis": "지원사업",
+    "name": "[충북] 2027년 일본 국제 식품박람회 충북관 참여기업 모집 공고",
+    "sub": "충청북도",
+    "perProject": "확인 필요",
+    "totalBudget": "-",
+    "ministry": "중소벤처기업부",
+    "agency": "충청북도기업진흥원",
+    "deadline": "2027-01-07",
+    "src": "BIZINFO",
+    "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?hashCode=&rowsSel=&rows=15&cpage=&cat=&schPblancDiv=&schJrsdCodeTy=&schWntyAt=&schAreaDetailCodes=&schEndAt=N&orderGb=&sort=&preKeywords=&condition=&condition1=&keyword=&pblancId=PBLN_000000000128630",
+    "tags": [
+      {
+        "text": "#중기부",
+        "type": "ministry"
+      },
+      {
+        "text": "#참여기관",
+        "type": "role"
+      }
+    ],
+    "origin": "BIZINFO",
+    "stage": "본공고",
+    "role": "주관",
+    "grade": "중",
+    "gradeWhy": "제조산업",
+    "status": "접수중",
+    "sz": "small",
+    "domain": []
   },
   {
     "id": "univ_uos_8964",
@@ -6097,273 +6107,6 @@
     ]
   },
   {
-    "id": "itcog_전자신문_863c1683c9",
-    "axis": "IT회사 동향",
-    "name": "“아마존 CEO, 오픈AI 비판 영화 '아티피셜' 배급포기 지시”",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "전자신문",
-    "deadline": "",
-    "pubDate": "2026-12-25",
-    "src": "전자신문",
-    "region": "global",
-    "company": "아마존",
-    "url": "https://www.etnews.com/20261225000026",
-    "tags": [
-      {
-        "text": "#전자신문",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "itcog_전자신문_a6a0fe3556",
-    "axis": "IT회사 동향",
-    "name": "오픈AI, 첫 AI 기기 출시 채비…서울서도 마케팅 인력 채용",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "전자신문",
-    "deadline": "",
-    "pubDate": "2026-12-25",
-    "src": "전자신문",
-    "region": "global",
-    "company": "오픈AI",
-    "url": "https://www.etnews.com/20261225000023",
-    "tags": [
-      {
-        "text": "#전자신문",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "itcog_전자신문_348cf490b4",
-    "axis": "IT회사 동향",
-    "name": "네덜란드 법원, 메타 AI안경 판매 중단 명령…“사생활 침해 우려”",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "전자신문",
-    "deadline": "",
-    "pubDate": "2026-12-25",
-    "src": "전자신문",
-    "region": "global",
-    "company": "메타",
-    "url": "https://www.etnews.com/20261225000022",
-    "tags": [
-      {
-        "text": "#전자신문",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "itcog_AI타임스_0a3ddb4578",
-    "axis": "IT회사 동향",
-    "name": "애플, 맥북서 3초 만에 3D 객체 생성...AI와 가상 공간 제작까지",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-25",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "애플",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218868",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "itcog_AI타임스_4a93d7a460",
-    "axis": "IT회사 동향",
-    "name": "구글, 3D 디지털 휴먼 기술 오픈소스로 공개...깃허브 인기 1위",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-25",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "구글",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218865",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "itcog_AI타임스_13adae73fc",
-    "axis": "IT회사 동향",
-    "name": "오픈AI, 챗GPT·코덱스에 사운드 생성 AI 도입...게임·영상에 음향까지",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-25",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "오픈AI",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218864",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "itcog_AI타임스_9980597a2a",
-    "axis": "IT회사 동향",
-    "name": "오픈AI, 내부 모델 7종 성능 공개...드러나는 '내부 AI' 경쟁",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-25",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "오픈AI",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218861",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "itcog_AI타임스_8cfc1df59d",
-    "axis": "IT회사 동향",
-    "name": "오픈AI 'AI 결혼식'의 전말...안전장치 고의 제거에 오페라 제작까지",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-25",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "오픈AI",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218857",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "itcog_AI타임스_b54b18e0b6",
-    "axis": "IT회사 동향",
-    "name": "메타, 네덜란드서 스마트 안경 판매 금지...사생활 침해 이유",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-25",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "메타",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218856",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": []
-  },
-  {
     "id": "itcog_AI타임스_dd09497317",
     "axis": "IT회사 동향",
     "name": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월",
@@ -6412,93 +6155,6 @@
     "origin": "IT동향(해외)",
     "sz": "small",
     "domain": []
-  },
-  {
-    "id": "itcog_AI타임스_794e3416a8",
-    "axis": "IT회사 동향",
-    "name": "아마존, 600억원 들인 '알트먼 영화' 배급 포기...재시 CEO가 관람 후 논의",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-25",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "아마존",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218873",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "itcog_AI타임스_4586bfed7a",
-    "axis": "IT회사 동향",
-    "name": "오픈AI, 첫 AI 기기 오프라인 판매 준비...한국서도 인력 채용",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-25",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "오픈AI",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218871",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
-  },
-  {
-    "id": "itcog_AI타임스_8deb41e57a",
-    "axis": "IT회사 동향",
-    "name": "MS, 해커와 AI 에이전트의 실제 대화 공개...5일간 AI 비용은 30달러",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "AI타임스",
-    "deadline": "",
-    "pubDate": "2026-12-25",
-    "src": "AI타임스",
-    "region": "global",
-    "company": "MS",
-    "url": "https://www.aitimes.com/news/articleView.html?idxno=218870",
-    "tags": [
-      {
-        "text": "#AI타임스",
-        "type": "agency"
-      },
-      {
-        "text": "#AI",
-        "type": "domain"
-      }
-    ],
-    "origin": "IT동향(해외)",
-    "sz": "small",
-    "domain": [
-      "AI·피지컬AI R&D"
-    ]
   },
   {
     "id": "itcog_전자신문_bbf6a2aceb",
@@ -10360,54 +10016,6 @@
     "domain": []
   },
   {
-    "id": "hk_2026122523921",
-    "name": "혼다, 이달말 한국서 차량 판매 종료",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-12-25",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/2026122523921",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "모빌리티·자동차",
-    "origin": "한경산업",
-    "sz": "small",
-    "domain": []
-  },
-  {
-    "id": "hk_202612240498",
-    "name": "'잘나가면 뭐하나, 다 거기서 거긴데'… 중국車에 무슨 일이",
-    "sub": "",
-    "perProject": "",
-    "totalBudget": "-",
-    "ministry": "",
-    "agency": "한경",
-    "deadline": "",
-    "pubDate": "2026-12-25",
-    "src": "한경",
-    "url": "https://www.hankyung.com/article/202612240498g",
-    "tags": [
-      {
-        "text": "#한경",
-        "type": "agency"
-      }
-    ],
-    "axis": "산업별 뉴스",
-    "category": "모빌리티·자동차",
-    "origin": "한경산업",
-    "sz": "small",
-    "domain": []
-  },
-  {
     "id": "hk_2026123140501",
     "name": "\"中, 친환경 선박도 추월하려해\"…HD현대 정기선, 위기의식 주문",
     "sub": "",
@@ -11337,5 +10945,106 @@
     "origin": "IT동향(해외)",
     "sz": "small",
     "domain": []
+  },
+  {
+    "id": "itcog_AI타임스_c04f141d6b",
+    "axis": "IT회사 동향",
+    "name": "오픈AI, '리만 가설 확장판' 증명 주장...MIT 교수 기계 검증 통과",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "AI타임스",
+    "deadline": "",
+    "pubDate": "2027-01-02",
+    "src": "AI타임스",
+    "region": "global",
+    "company": "오픈AI",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219109",
+    "tags": [
+      {
+        "text": "#AI타임스",
+        "type": "agency"
+      },
+      {
+        "text": "#AI",
+        "type": "domain"
+      }
+    ],
+    "origin": "IT동향(해외)",
+    "sz": "small",
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
+  },
+  {
+    "id": "itcog_AI타임스_011e021d5b",
+    "axis": "IT회사 동향",
+    "name": "LG전자, CES서 자동차 AI '온스파이어' 공개...엔비디아·퀄컴·구글과 협력",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "AI타임스",
+    "deadline": "",
+    "pubDate": "2027-01-02",
+    "src": "AI타임스",
+    "region": "global",
+    "company": "엔비디아",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219107",
+    "tags": [
+      {
+        "text": "#AI타임스",
+        "type": "agency"
+      },
+      {
+        "text": "#AI",
+        "type": "domain"
+      },
+      {
+        "text": "#반도체·전자",
+        "type": "domain"
+      },
+      {
+        "text": "#모빌리티·자동차",
+        "type": "domain"
+      }
+    ],
+    "origin": "IT동향(해외)",
+    "sz": "small",
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
+  },
+  {
+    "id": "itcog_AI타임스_6dea2e5b46",
+    "axis": "IT회사 동향",
+    "name": "[AI 이슈트렌드] 트럼프 쿠바 공습 속 구글 해킹·힌튼 AI 체르노빌 경고 화제",
+    "sub": "",
+    "perProject": "",
+    "totalBudget": "-",
+    "ministry": "",
+    "agency": "AI타임스",
+    "deadline": "",
+    "pubDate": "2027-01-01",
+    "src": "AI타임스",
+    "region": "global",
+    "company": "구글",
+    "url": "https://www.aitimes.com/news/articleView.html?idxno=219099",
+    "tags": [
+      {
+        "text": "#AI타임스",
+        "type": "agency"
+      },
+      {
+        "text": "#AI",
+        "type": "domain"
+      }
+    ],
+    "origin": "IT동향(해외)",
+    "sz": "small",
+    "domain": [
+      "AI·피지컬AI R&D"
+    ]
   }
 ]
